@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ff8a5b">
+<title>رژیم‌دونی 🐱</title>
+<style>
+:root{--p:#ff8a5b;--c:#fff4e6;--i:#3d2c4d;--g:#5cc9a7;--r:#ef5b6b;--y:#ffc857}
+*{box-sizing:border-box}
+body{margin:0;background:var(--c);color:var(--i);font-family:Vazirmatn,Tahoma,system-ui,sans-serif;padding-bottom:84px}
+main{max-width:520px;margin:auto;padding:14px}
+.hd{background:linear-gradient(135deg,#ff8a5b,#ffb38a);border-radius:28px;padding:14px;color:#fff}
+.row{display:flex;align-items:center;gap:10px}.sb{justify-content:space-between}
+.bub{background:#fff;color:var(--i);border-radius:16px;padding:10px;text-align:center;font-weight:700;margin-top:10px}
+.card{background:#fff;border-radius:22px;padding:14px;margin:10px 0}
+button,select,input{font:inherit}
+button{border:0;border-radius:14px;padding:8px 14px;background:var(--p);color:#fff;cursor:pointer}
+button.o{background:#fff;color:var(--p);border:1px solid var(--p)}
+input,select{width:100%;padding:10px;border:1px solid #ddd;border-radius:12px;margin:5px 0}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -2px 12px #0001}
+nav div{text-align:center;font-size:12px;padding:4px 14px;border-radius:14px;cursor:pointer}nav div.on{background:#ffe9d6;font-weight:800}
+.li{padding:10px 4px;border-bottom:1px solid #f0e6dc;display:flex;justify-content:space-between;gap:8px;cursor:pointer}
+.li small{color:#888}
+#m{position:fixed;inset:0;background:#0006;display:none;align-items:flex-end;justify-content:center;z-index:9}#m.on{display:flex}
+.sheet{background:#fff;width:100%;max-width:520px;max-height:85vh;overflow:auto;border-radius:24px 24px 0 0;padding:16px}
+.chips span{display:inline-block;background:var(--c);border-radius:20px;padding:6px 14px;margin:4px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}
+.grid b{font-size:13px}.grid i{display:block}
+.d{aspect-ratio:1;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;cursor:pointer}
+.d.g{background:var(--g);color:#fff}.d.y{background:var(--y);color:#fff}.d.r{background:var(--r);color:#fff}
+.bars{display:flex;align-items:flex-end;justify-content:space-around;height:150px}
+.bars div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;font-size:11px;gap:2px}
+.bars span{width:28px;border-radius:8px}
+.bar{height:8px;background:var(--c);border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--p)}
+#t{position:fixed;top:16px;left:50%;transform:translateX(-50%);background:var(--i);color:#fff;padding:8px 18px;border-radius:20px;opacity:0;transition:.3s;z-index:10;pointer-events:none}#t.on{opacity:1}
+.sw{display:flex;gap:6px}.sw button{flex:1;background:#fff;color:var(--p);border:1px solid var(--p)}.sw button.on{background:var(--p);color:#fff}
+
+body{background:var(--c) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cg fill='%23ff8a5b' opacity='.08'%3E%3Ccircle cx='20' cy='22' r='5'/%3E%3Ccircle cx='32' cy='16' r='5'/%3E%3Ccircle cx='44' cy='22' r='5'/%3E%3Cellipse cx='32' cy='34' rx='10' ry='8'/%3E%3C/g%3E%3C/svg%3E")}
+.ct{display:inline-block;filter:drop-shadow(0 5px 5px #0002);overflow:visible;cursor:pointer}
+.ct .tail{animation:wag 1.6s ease-in-out infinite alternate}
+@keyframes wag{from{transform:rotate(-10deg)}to{transform:rotate(14deg)}}
+.ct .bl{animation:blink 4s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.ct .hd2{animation:nod 2.4s ease-in-out infinite alternate}
+@keyframes nod{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+.ct .ear{animation:tw 5s infinite}
+@keyframes tw{0%,88%,100%{transform:rotate(0)}93%{transform:rotate(14deg)}}
+.ct .bd{animation:br 2.4s ease-in-out infinite alternate}
+@keyframes br{from{transform:scaleY(1)}to{transform:scaleY(1.035)}}
+.ct.jump{animation:jmp .9s ease}
+@keyframes jmp{0%,100%{transform:translateY(0)}40%{transform:translateY(-26px) scaleY(1.06)}}
+.scene{position:relative;background:linear-gradient(160deg,#ffb38a,#ff8a5b 50%,#b784ff);border-radius:32px;padding:16px 12px 0;color:#fff;overflow:hidden;box-shadow:0 10px 24px #ff8a5b55}
+.scene:before{content:"✨ ⭐ 🌙";position:absolute;top:44px;left:14px;opacity:.55;letter-spacing:8px}
+.gr{font-size:21px;font-weight:900}
+.logo{background:#fff3;border-radius:14px;padding:4px 10px;font-weight:900;white-space:nowrap}
+.bub2{position:relative;background:#fff;color:var(--i);border-radius:18px;padding:10px 14px;text-align:center;font-weight:700;margin:16px 10px 12px}
+.bub2:after{content:"";position:absolute;bottom:-9px;right:28%;border:9px solid transparent;border-bottom:0;border-top-color:#fff}
+.cats{display:flex;justify-content:space-around;align-items:flex-end;margin-bottom:-28px;position:relative;z-index:1}
+.sofa{display:flex;justify-content:space-around;background:#6b4a8a;border-radius:26px 26px 0 0;margin:0 -12px;padding:38px 0 8px;font-size:12px;font-weight:700}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.tile{background:#fff;border-radius:18px;padding:10px 6px;text-align:center;box-shadow:0 3px 10px #0000000d}.tile b{font-size:20px;display:block}.tile small{color:#888;font-size:11px}
+.mh{border-radius:14px;padding:6px 10px;margin-bottom:4px}
+.pc{background:linear-gradient(135deg,#fff,#ffe9d6);border:1.5px dashed var(--p)}
+.poem{background:#fff4e6;border-radius:16px;padding:14px;text-align:center;font-size:18px;font-weight:700;line-height:2.2;margin:10px 0}.poem small{display:block;color:#a0527a;font-size:12px}
+nav{left:12px;right:12px;bottom:10px;border-radius:26px;box-shadow:0 6px 20px #3d2c4d26}
+.card{box-shadow:0 3px 12px #3d2c4d0d}
+.gwrap{position:relative;padding-top:22px}.gauge{display:flex;height:14px;border-radius:10px;overflow:hidden}.gauge i{display:block}
+.mk{position:absolute;top:0;transform:translateX(50%);font-size:20px}
+.gl{display:flex;font-size:10px;color:#888;text-align:center}.gl span{display:block}
+</style></head><body>
+<main id="app"></main>
+<nav id="nav"></nav><div id="m"></div><div id="t"></div>
+<script>
+// داده‌ی غذاها: نام,کالری/۱۰۰گرم,قند,چربی,واحدها(نام:گرم;...),جایگزین — برای افزودن غذا فقط یک خط اضافه کنید
+const F=`برنج پخته,130,0,0.3,بشقاب:200;کفگیر:100;مشت:80
+چلوکباب کوبیده,250,1,17,سیخ:100,جوجه‌کباب بدون پوست
+جوجه‌کباب,170,0,7,سیخ:120
+قورمه‌سبزی,130,1,9,کاسه:250;ملاقه:100
+قیمه,150,2,9,کاسه:250;ملاقه:100
+فسنجان,220,5,16,کاسه:250,خورشت سبزی
+آبگوشت,110,1,5,کاسه:350
+آش رشته,70,1,2,کاسه:300;نیم‌کاسه:150
+عدسی,100,1,3,کاسه:250
+حلیم,190,3,8,کاسه:250
+نان سنگک,250,1,1,کف‌دست:40;تکه:100
+نان لواش,275,1,1,کف‌دست:25;عدد:60
+نان بربری,270,1,2,کف‌دست:45;تکه:100
+نان تافتون,265,1,1,کف‌دست:30;عدد:90
+پنیر,290,1,22,قاشق:15;لقمه:25;تکه:30,پنیر کم‌چرب
+پنیر خامه‌ای,342,4,34,قاشق:15,پنیر کم‌چرب
+تخم‌مرغ آب‌پز,155,1,11,عدد:50
+املت,160,2,12,بشقاب:200
+کره,717,0,81,قاشق:12;تکه:10,مربا یا عسل کم
+مربا,260,60,0,قاشق:20,میوه تازه
+عسل,304,82,0,قاشق:20,خرما
+شیر,60,5,3,لیوان:240
+ماست,60,4,3,کاسه:200;قاشق:30
+دوغ,25,3,1,لیوان:250
+چای شیرین,30,7,0,استکان:100;لیوان:200,چای بدون شکر
+چای ساده,1,0,0,استکان:100;لیوان:200
+قهوه,2,0,0,فنجان:150
+نوشابه,42,10.6,0,لیوان:250;قوطی:330,دوغ یا آب با لیمو
+آبمیوه,47,10,0,لیوان:250;پاکت:200,میوه تازه
+آب‌پرتقال تازه,45,9,0.2,لیوان:250
+سیب,52,10,0.2,عدد:180
+موز,89,12,0.3,عدد:120
+پرتقال,47,9,0.1,عدد:200
+خرما,282,63,0.4,عدد:8
+هندوانه,30,6,0.2,برش:300
+خیار,15,2,0.1,عدد:100
+گوجه‌فرنگی,18,3,0.2,عدد:120
+سیب‌زمینی سرخ‌کرده,312,0.3,15,بشقاب:150;مشت:50,سیب‌زمینی آب‌پز
+سیب‌زمینی آب‌پز,87,1,0.1,عدد:150
+پیتزا,266,3.6,10,برش:110,ساندویچ مرغ گریل
+همبرگر,295,5,14,عدد:200,ساندویچ مرغ گریل
+کالباس,250,2,20,برش:20,مرغ گریل
+سوسیس,300,2,27,عدد:60,سینه مرغ
+چیپس,536,0.5,35,مشت:30,بادام یا گردو
+پفک,530,3,32,مشت:30,پاپ‌کورن ساده
+شکلات شیری,535,57,30,تکه:10;عدد:40,خرما یا شکلات تلخ
+کیک,400,35,20,برش:80,میوه یا ماست
+بستنی,207,21,11,اسکوپ:60;عدد:100,ماست یخی
+زولبیا بامیه,450,40,22,عدد:30,میوه تازه
+بادام,579,4,50,مشت:25;عدد:1.2
+گردو,654,3,65,عدد:5;مغز:10
+سینه مرغ,165,0,3.6,تکه:150
+مرغ سرخ‌شده,250,0,15,تکه:120,مرغ گریل
+ماهی,140,0,6,تکه:150
+ماکارونی,158,1,1,بشقاب:250
+زرشک‌پلو با مرغ,170,2,6,بشقاب:350
+عدس‌پلو,150,2,4,بشقاب:300
+سالاد شیرازی,25,3,0.3,کاسه:150`.trim().split('\n').map(l=>{const p=l.split(',');const u={'گرم':1};(p[4]||'').split(';').filter(Boolean).forEach(x=>{const q=x.split(':');u[q[0]]=+q[1]});return{n:p[0],k:+p[1],s:+p[2],f:+p[3],u,a:p[5]||''}});
+const SP={'پیاده‌روی':3.5,'دویدن':9,'دوچرخه':7,'شنا':7,'یوگا':3,'باشگاه (وزنه)':5,'فوتبال':8,'طناب':11,'پله':8,'رقص':5};
+const MEALS=['صبحانه','ناهار','شام','میان‌وعده'],MI=['🥞','🍛','🍲','🍪'];
+const POEMS=['توانا بود هر که دانا بود<br>ز دانش دل پیر برنا بود','قناعت توانگر کند مرد را<br>خبر کن حریص جهانگرد را','بنی‌آدم اعضای یکدیگرند<br>که در آفرینش ز یک گوهرند'];
+let D=Object.assign({name:'',limit:2000,w:70,h:170,t:65,age:25,male:true,logs:[],ex:[],wl:[],custom:[]},JSON.parse(localStorage.getItem('rd')||'{}'));
+D.custom.forEach(c=>F.push(c));
+const $=s=>document.querySelector(s);
+const save=()=>{localStorage.setItem('rd',JSON.stringify(D));render()};
+const key=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+const sum=(a,f)=>a.reduce((x,e)=>x+e[f],0);
+const day=d=>D.logs.filter(e=>e.d==d),tot=(d,f)=>sum(day(d),f),burn=d=>sum(D.ex.filter(e=>e.d==d),'k');
+const ok=d=>tot(d,'k')<=D.limit+burn(d);
+const fa=n=>String(n).replace(/\d/g,x=>'۰۱۲۳۴۵۶۷۸۹'[x]);
+const pn=s=>{s=String(s).replace(/[۰-۹]/g,x=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(x)).replace('٫','.');const v=parseFloat(s);return isNaN(v)?null:v};
+const NAMES={g:'لیمو',w:'شاتوت'};
+function cat(k,m='n',s=120,c=''){const g=k=='g',fu=g?'#9c99a8':'#fffaf4',sh=g?'#6f6c7c':'#efdfce',be=g?'#d9d6e0':'#fff',ou='#3d2c4d',ir=g?'#e8a93a':'#8ec5d8',co=g?'#4fa3e0':'#ff7aa2';
+const st=`stroke="${ou}" stroke-width="2.6" stroke-linejoin="round"`;
+const ey=x=>m=='h'?`<path d="M${x-9} 62Q${x} 49 ${x+9} 62" fill="none" stroke="${ou}" stroke-width="3.6" stroke-linecap="round"/>`:m=='z'?`<path d="M${x-9} 57Q${x} 66 ${x+9} 57" fill="none" stroke="${ou}" stroke-width="3.4" stroke-linecap="round"/>`:m=='l'?`<text x="${x}" y="67" font-size="21" text-anchor="middle" fill="#ff4d79">♥</text>`:`<g class="bl" style="transform-origin:${x}px 58px"><ellipse cx="${x}" cy="58" rx="9" ry="10.5" fill="#fff" ${st}/><ellipse cx="${x}" cy="59" rx="6.5" ry="8" fill="${ir}"/><ellipse cx="${x}" cy="60" rx="3.2" ry="5.5" fill="${ou}"/><circle cx="${x-2.5}" cy="55" r="2.4" fill="#fff"/></g>`;
+const mouth=m=='h'||m=='l'?`<path d="M60 75Q70 92 80 75Z" fill="#7a2a40" ${st}/><path d="M65 83Q70 89 75 83Q70 80 65 83Z" fill="#ff8fa3"/>`:m=='w'?`<path d="M62 83Q70 75 78 83" fill="none" stroke="${ou}" stroke-width="2.4" stroke-linecap="round"/>`:m=='z'?`<path d="M64 77Q70 82 76 77" fill="none" stroke="${ou}" stroke-width="2.4" stroke-linecap="round"/>`:`<path d="M70 73Q70 80 63 80M70 73Q70 80 77 80" fill="none" stroke="${ou}" stroke-width="2.4" stroke-linecap="round"/>`;
+const tail='M100 140C138 142 142 104 122 94';
+return `<svg class="ct ${c}" viewBox="0 0 140 160" width="${s}" height="${Math.round(s*160/140)}" onclick="meow('${k}',event)">
+<g class="tail" style="transform-origin:100px 140px"><path d="${tail}" fill="none" stroke="${ou}" stroke-width="15" stroke-linecap="round"/><path d="${tail}" fill="none" stroke="${fu}" stroke-width="10" stroke-linecap="round"/>${g?`<path d="${tail}" fill="none" stroke="${sh}" stroke-width="10" stroke-dasharray="4 9"/>`:''}</g>
+<g class="bd" style="transform-origin:70px 156px"><ellipse cx="70" cy="122" rx="38" ry="34" fill="${fu}" ${st}/><ellipse cx="70" cy="130" rx="21" ry="23" fill="${be}"/>${g?`<path d="M36 112l10 2M34 124l12 0M104 112l-10 2M106 124l-12 0" stroke="${sh}" stroke-width="4" stroke-linecap="round"/>`:`<path d="M54 112l6 12 6-12 4 14 6-14 6 12 6-12" fill="none" stroke="${sh}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`}
+<path d="M42 100Q70 114 98 100" fill="none" stroke="${co}" stroke-width="7" stroke-linecap="round"/><circle cx="70" cy="111" r="5" fill="#ffc857" stroke="${ou}" stroke-width="1.6"/>
+<ellipse cx="54" cy="152" rx="13" ry="8" fill="${fu}" ${st}/><ellipse cx="86" cy="152" rx="13" ry="8" fill="${fu}" ${st}/></g>
+<g class="hd2" style="transform-origin:70px 98px">
+<g class="ear" style="transform-origin:100px 34px"><path d="M104 48L100 12L74 32Z" fill="${fu}" ${st}/><path d="M99 36L98 22L86 31Z" fill="#ffb3c1"/></g>
+<path d="M36 48L40 12L66 32Z" fill="${fu}" ${st}/><path d="M41 36L42 22L54 31Z" fill="#ffb3c1"/>
+${g?'':`<path d="M32 60L19 67L31 71L21 80L35 81Z" fill="${fu}" ${st}/><path d="M108 60L121 67L109 71L119 80L105 81Z" fill="${fu}" ${st}/>`}
+<ellipse cx="70" cy="60" rx="42" ry="36" fill="${fu}" ${st}/>
+${g?`<path d="M70 25v12M60 27l2 10M80 27l-2 10M30 58l9 2M31 68l9-1M110 58l-9 2M109 68l-9-1" stroke="${sh}" stroke-width="3.2" stroke-linecap="round"/>`:''}
+<circle cx="40" cy="71" r="6" fill="#ff9fb0" opacity=".5"/><circle cx="100" cy="71" r="6" fill="#ff9fb0" opacity=".5"/>
+${ey(52)}${ey(88)}
+<path d="M66 67h8l-4 5.5Z" fill="#ff8fa3" stroke="${ou}" stroke-width="1.6" stroke-linejoin="round"/>${mouth}
+<path d="M30 66L10 61M30 72L10 74M110 66L130 61M110 72L130 74" stroke="${ou}" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+${m=='w'?`<path d="M41 42L61 48M99 42L79 48" stroke="${ou}" stroke-width="3" stroke-linecap="round"/><path d="M120 38Q127 50 120 56Q113 50 120 38Z" fill="#7fd0ff" stroke="${ou}" stroke-width="1.5"/>`:''}
+</g></svg>`}
+function meow(k,e){const L=['میو~ 🐾','میااااو! گشنمه 🐟','خرخرخر… 💕','دوستت دارم '+(D.name||'')+' 😻','دستت درد نکنه!'];toast(NAMES[k]+': '+L[Math.floor(Math.random()*L.length)]);const x=e.currentTarget;x.classList.add('jump');setTimeout(()=>x.classList.remove('jump'),900)}
+const SEED=Math.random(),NICE=['قشنگ','عزیز','نازنین','خوشگل','جان'];
+const GR={m:['صبح بخیر {n} {c} ☀️','صبح بخیر ای زیبا 🌸','سلام {n} {c}! روزت پر از شیرینی (بدون قند اضافه 😉)','{n} {c}، صبح تو بخیر! گربه‌ها بیدارن 🐾'],d:['ظهر بخیر {n} {c} 🌤️','{n} جان، وقت ناهاره! 🍛','سلام ای زیبا، ظهرت بخیر ✨'],e:['عصر بخیر {n} {c} 🌇','{n} {c}، عصرت بخیر! میان‌وعده‌ی سالم یادت نره 🍎','سلام ای زیبا، عصر قشنگی داریم 💫'],n:['شب بخیر {n} {c} 🌙','{n} {c}، شبت آروم 🌟','سلام ای زیبا، آخر شبی دلمون برات تنگ شد 💕']};
+function greet(){const h=new Date().getHours(),a=GR[h<11?'m':h<17?'d':h<21?'e':'n'];let s=a[Math.floor(SEED*a.length)];const nm=D.name||'';if(!nm)s=s.replace('{n} {c}','ای زیبا').replace('{n} جان','ای زیبا');return s.replace('{n}',nm).replace('{c}',NICE[Math.floor(SEED*10)%5])}
+const PO=[
+{t:'تن آدمی شریف است به جان آدمیت<br>نه همین لباس زیباست نشان آدمیت',a:'سعدی',x:'ارزش آدم به جان و اخلاقشه، نه ظاهر و لباس. رژیم برای سالم‌تر شدنه، نه برای نفرت از خودت. امروز با بدنت دوست باش.'},
+{t:'بنی‌آدم اعضای یکدیگرند<br>که در آفرینش ز یک گوهرند',a:'سعدی',x:'همه‌ی ما به هم وصلیم. امروز از یکی کمک بگیر یا به کسی کمک کن؛ راه سلامتی با همراه آسون‌تره.'},
+{t:'قناعت توانگر کند مرد را<br>خبر کن حریص جهانگرد را',a:'سعدی',x:'بسنده کردن ثروته. امروز به اندازه بخور؛ حرص و زیاده‌خواهی آرامش رو می‌گیره.'},
+{t:'توانا بود هر که دانا بود<br>ز دانش دل پیر برنا بود',a:'فردوسی',x:'دانایی یعنی قدرت. هر چی درباره‌ی خوراکی‌ها بیشتر بدونی، انتخاب بهتری می‌کنی؛ همین اپ هم برای همینه.'},
+{t:'یوسف گم‌گشته باز آید به کنعان غم مخور<br>کلبه‌ی احزان شود روزی گلستان غم مخور',a:'حافظ',x:'روزهایی که وزن ثابت مونده یا سخت گذشته موقتیه. غم نخور و ادامه بده؛ این روزها هم تموم می‌شن.'},
+{t:'آسایش دو گیتی تفسیر این دو حرف است<br>با دوستان مروت با دشمنان مدارا',a:'حافظ',x:'مهربونی و مدارا. با خودت هم مدارا کن: اگه یه روز از برنامه جا موندی ملامتش نکن، فردا دوباره شروع کن.'},
+{t:'ای برادر تو همه اندیشه‌ای<br>مابقی خود استخوان و ریشه‌ای',a:'مولوی',x:'ذهن و نیت تو راهت رو می‌سازه. به خودت بگو «می‌تونم» و قدم‌های کوچیک امروز رو بردار.'},
+{t:'خوردن برای زیستن و ذکر کردن است<br>تو معتقد که زیستن از بهر خوردن است',a:'سعدی',x:'غذا وسیله‌ست نه هدف؛ برای زندگی کردن می‌خوریم. از غذات لذت ببر ولی بذار انرژی بده، نه این‌که زندگی رو بگیره.'},
+{t:'گرچه منزل بس خطرناک است و مقصد ناپدید<br>هیچ راهی نیست کان را نیست پایان غم مخور',a:'حافظ',x:'راه سخته و هدف دوره، اما هر راهی تموم می‌شه. قدم‌های کوچیک روزانه تو رو می‌رسونه.'},
+{t:'صبحدم مرغ چمن با گل نوخاسته گفت<br>ناز کم کن که در این باغ بسی چون تو شکفت',a:'حافظ',x:'هر روز مثل گل تازه‌ای هستی، ولی مغرور نشو و با تلاش ادامه بده. امروز مسابقه‌ات فقط با خودِ دیروزته.'}];
+function poem(i){const n=PO.length;i=i==null?Math.floor(Date.now()/864e5)%n:((i%n)+n)%n;const p=PO[i];modal(`<div class=row style="align-items:flex-end">${cat('w','l',80)}<h3 style="flex:1">📜 شعر امروز${D.name?' برای '+D.name:''}</h3></div><div class=poem>${p.t}<small>— ${p.a}</small></div><b>✨ تفسیر</b><p style="line-height:2">${p.x}</p><div class="row sb"><button class=o onclick="poem(${i-1})">قبلی</button><button class=o onclick="poem(${i+1})">بعدی</button></div>`)}
+function askName(){modal(`<div class=row style="justify-content:center;align-items:flex-end">${cat('g','h',90)}${cat('w','h',90)}</div><h3>سلام! اسمت چیه؟ 🐾</h3><p>تا هر بار که میای، قشنگ صدات کنیم.</p><input id=nm value="${D.name}" placeholder="مثلاً مهدیه"><button onclick="D.name=$('#nm').value.trim();closeM();save()">باشه!</button> <button class=o onclick="closeM()">بعداً</button>`);setTimeout(()=>$('#nm')&&$('#nm').focus(),50)}
+const M=$('#m');
+function modal(h){M.innerHTML='<div class=sheet>'+h+'</div>';M.classList.add('on')}
+function closeM(){M.classList.remove('on')}
+M.onclick=e=>{if(e.target==M)closeM()};
+function toast(t){const x=$('#t');x.textContent=t;x.classList.add('on');setTimeout(()=>x.classList.remove('on'),1600)}
+// تقویم شمسی
+const pf=new Intl.DateTimeFormat('en-u-ca-persian',{year:'numeric',month:'numeric',day:'numeric'});
+const jp=d=>{const p=pf.formatToParts(d),g=t=>+((p.find(x=>x.type==t)||{}).value);return{y:g('year')||g('relatedYear'),m:g('month'),d:g('day')}};
+const firstOf=d=>{const x=new Date(d.getFullYear(),d.getMonth(),d.getDate(),12);x.setDate(x.getDate()-jp(x).d+1);return x};
+const mn=d=>new Intl.DateTimeFormat('fa-IR-u-ca-persian',{month:'long',year:'numeric'}).format(d);
+let cm=firstOf(new Date()),tab=0;
+// ───── صفحه‌ها
+function home(){const d=key(new Date()),e=tot(d,'k'),b=burn(d),lim=D.limit+b,r=e/lim,n=D.name||'عزیزم';
+const msg=e==0?`${n}، امروز چی میل می‌کنی؟ منتظرتیم!`:r<.6?`آفرین ${n}! هنوز جا داری 🐟`:r<=1?'نزدیک سقفی؛ حواست باشه 😼':`میو! از سقف کالری رد شدی ${n} 🙀`;
+const m1=e==0?'n':r<=1?'h':'w',m2=e==0?'n':r<.6?'l':r<=1?'h':'w';
+const col=r<=.85?'var(--g)':r<=1?'var(--y)':'var(--r)',MC=['#ffe3d3','#fff1c9','#e6dcff','#d9f5ea'];
+const today=new Intl.DateTimeFormat('fa-IR-u-ca-persian',{weekday:'long',day:'numeric',month:'long'}).format(new Date());
+const tile=(ic,l,v,mx)=>`<div class=tile>${ic}<b>${fa(Math.round(v))}</b><small>${l}${mx?' از '+fa(mx):''}</small>${mx?`<div class=bar><i style="width:${Math.min(100,100*v/mx)}%;background:${v>mx?'var(--r)':'var(--g)'}"></i></div>`:''}</div>`;
+return `<div class=scene><div class="row sb" style="align-items:flex-start"><div><div class=gr>${greet()}</div><small>${today}</small></div><div class=logo>رژیم‌دونی 🐾</div></div>
+<div class=bub2>${msg}</div><div class=cats>${cat('g',m1,128)}${cat('w',m2,128)}</div><div class=sofa><span>${NAMES.g}</span><span>${NAMES.w}</span></div></div>
+<div class="card row sb pc"><div><b>📜 شعر امروز</b><br><small>یه بیت با تفسیر، مخصوص امروز تو</small></div><button onclick="poem()">بخون</button></div>
+<div class="card row"><svg width=130 height=130 viewBox="0 0 130 130"><path d="M22 44L28 8L56 28Z" fill="${col}" stroke="#3d2c4d" stroke-width="2.5" stroke-linejoin="round"/><path d="M108 44L102 8L74 28Z" fill="${col}" stroke="#3d2c4d" stroke-width="2.5" stroke-linejoin="round"/><circle cx=65 cy=74 r=46 fill=#fff stroke="#fff4e6" stroke-width=12 /><circle cx=65 cy=74 r=46 fill=none stroke="${col}" stroke-width=12 stroke-linecap=round stroke-dasharray="${Math.min(1,r)*289} 289" transform="rotate(-90 65 74)"/><path d="M4 68L16 72M4 80L16 78M126 68L114 72M126 80L114 78" stroke="#3d2c4d" opacity=".35" stroke-linecap="round"/><text x=65 y=76 text-anchor=middle font-size=24 font-weight=900 fill=#3d2c4d>${fa(Math.round(e))}</text><text x=65 y=94 text-anchor=middle font-size=10 fill=#3d2c4d>از ${fa(Math.round(lim))} کالری</text></svg>
+<div style="flex:1;line-height:2"><b style="color:${col};font-size:16px">${lim>=e?'مانده: '+fa(Math.round(lim-e)):'اضافه: '+fa(Math.round(e-lim))} کالری</b><br><button class=o onclick="exDlg()">🏃 ثبت ورزش</button></div></div>
+<div class=tiles>${tile('🍬','قند (گرم)',tot(d,'s'),50)}${tile('🧈','چربی (گرم)',tot(d,'f'),70)}${tile('🔥','کالری ورزش',b,0)}</div>`+
+MEALS.map((m,mi)=>{const it=D.logs.map((e,i)=>[e,i]).filter(([e])=>e.d==d&&e.meal==m);
+return `<div class=card><div class="row sb mh" style="background:${MC[mi]}"><b style="font-size:16px">${MI[mi]} ${m}</b><span>${fa(Math.round(sum(it.map(x=>x[0]),'k')))} کالری <button onclick="addFood('${m}')">＋</button></span></div>${it.map(([e,i])=>`<div class=li><span>${e.n}<br><small>${e.q}</small></span><span>${fa(Math.round(e.k))} <button class=o onclick="D.logs.splice(${i},1);save()">✕</button></span></div>`).join('')||'<small>هنوز چیزی ثبت نشده 🐟</small>'}</div>`}).join('')}
+function calv(){const days=[];let x=new Date(cm);const m=jp(x).m;while(jp(x).m==m){days.push(new Date(x));x.setDate(x.getDate()+1)}
+return `<div class="row sb"><button class=o onclick="mv(-1)">›</button><h2>${mn(cm)}</h2><button class=o onclick="mv(1)">‹</button></div><div class=grid>${[...'شیدسچپج'].map(s=>`<b>${s}</b>`).join('')}${'<i></i>'.repeat((cm.getDay()+1)%7)}${days.map(d=>{const k=key(d),h=day(k).length,e=tot(k,'k'),l=D.limit+burn(k);const c=!h?'':e<=l?'g':e<=l*1.1?'y':'r';return `<div class="d ${c}" onclick="dayInfo('${k}')">${fa(jp(d).d)}</div>`}).join('')}</div><p>🟩 در محدوده &nbsp; 🟨 کمی بالا &nbsp; 🟥 رد شدی</p>`}
+function mv(s){cm=firstOf(new Date(cm.getTime()+(s<0?-86400000:32*86400000)));render()}
+function dayInfo(k){const e=tot(k,'k');modal(`<h3>${fa(Math.round(e))} از ${fa(Math.round(D.limit+burn(k)))} کالری</h3>${day(k).map(x=>`<div class=li><span>${x.meal}: ${x.n}</span><span>${fa(Math.round(x.k))}</span></div>`).join('')||'چیزی ثبت نشده 😺'}`)}
+function dash(){const now=new Date(),days=Array.from({length:7},(_,i)=>{const d=new Date(now);d.setDate(d.getDate()-6+i);return d});
+const v=days.map(d=>tot(key(d),'k')),mx=Math.max(D.limit,...v);
+const top={};days.forEach(d=>day(key(d)).forEach(e=>top[e.n]=(top[e.n]||0)+e.k));const tp=Object.entries(top).sort((a,b)=>b[1]-a[1]).slice(0,5);
+const lg=days.map(key).filter(k=>day(k).length),okd=lg.filter(ok).length;
+const mins=sum(D.ex.filter(e=>days.some(d=>key(d)==e.d)),'min');
+const as=lg.length?sum(lg.map(k=>({s:tot(k,'s')})),'s')/lg.length:0,af=lg.length?sum(lg.map(k=>({f:tot(k,'f')})),'f')/lg.length:0;
+const hm=D.h/100,bmi=D.w/(hm*hm),cl=bmi<18.5?['کمبود وزن','#4fa3e0','کمی بیشتر بخور و پروتئین رو جدی بگیر 🥛']:bmi<25?['نرمال','var(--g)','عالیه! همین ریتم رو حفظ کن 🎉']:bmi<30?['اضافه وزن','var(--y)','با کمی تحرک و کنترل کالری برمی‌گردی 💪']:['چاقی','var(--r)','قدم‌های کوچیک و پیوسته؛ با متخصص تغذیه هم مشورت کن 🩺'];
+const pos=Math.max(2,Math.min(98,(bmi-15)/25*100));
+const bmiCard=`<div class=card><div class="row sb"><b>⚖️ شاخص توده بدنی (BMI)</b><b style="color:${cl[1]};font-size:24px">${fa(bmi.toFixed(1))}</b></div><div class=gwrap><div class=gauge><i style="flex:3.5;background:#4fa3e0"></i><i style="flex:6.5;background:var(--g)"></i><i style="flex:5;background:var(--y)"></i><i style="flex:10;background:var(--r)"></i></div><span class=mk style="right:${pos}%">🐱</span></div><div class=gl><span style="flex:3.5">کمبود</span><span style="flex:6.5">نرمال</span><span style="flex:5">اضافه</span><span style="flex:10">چاقی</span></div><p>وضعیت تو: <b style="color:${cl[1]}">${cl[0]}</b><br>محدوده‌ی وزن سالم برای قد ${fa(D.h)}: ${fa(Math.round(18.5*hm*hm))} تا ${fa(Math.round(24.9*hm*hm))} کیلوگرم<br>${cl[2]}</p></div>`;
+const tip=!lg.length?'هنوز داده‌ای نیست؛ اولین وعده‌ات رو ثبت کن!':okd>=lg.length*.7?'هفته‌ی عالی‌ای داشتی! 🐾':mins<150?'کمی ورزش بیشتر کمک می‌کنه؛ هفته‌ای ۱۵۰ دقیقه توصیه‌ی سازمان جهانی بهداشته.':'کمی از سقف کالری بالاتر رفتی؛ میان‌وعده‌ها رو سبک‌تر کن.';
+return `<h2>📊 داشبورد</h2>${bmiCard}<div class=card>کالری ۷ روز اخیر<div class=bars>${days.map((d,i)=>`<div>${fa(Math.round(v[i]))}<span style="height:${4+110*v[i]/mx}px;background:${!v[i]?'#ddd':ok(key(d))?'var(--g)':'var(--r)'}"></span>${fa(jp(d).d)}</div>`).join('')}</div><small>سقف روزانه: ${fa(D.limit)} کالری</small></div>
+<div class=row><div class=card style="flex:1;text-align:center"><h2>${fa(okd)} از ${fa(lg.length)}</h2>روز موفق ✅</div><div class=card style="flex:1;text-align:center"><h2>${fa(Math.round(mins))} / ۱۵۰</h2>دقیقه ورزش 🏃</div></div>
+<div class=card>میانگین روزانه — قند: ${fa(Math.round(as))} گرم · چربی: ${fa(Math.round(af))} گرم<br><br><b>🍽️ پرکالری‌ترین‌ها</b>${tp.map(([n,k])=>`<div class=li style="display:block"><div class=row style="justify-content:space-between"><span>${n}</span><span>${fa(Math.round(k))}</span></div><div class=bar><i style="width:${100*k/tp[0][1]}%"></i></div></div>`).join('')}</div>
+<div class="card row" style="background:#ffe9d6">${cat('g',(!lg.length||okd>=lg.length*.7)?'h':'w',90)}<span>${tip}</span></div>`}
+function prof(){const{w,h,t,age,male,limit}=D,tdee=(10*w+6.25*h-5*age+(male?5:-161))*1.4,g=t<w?'کاهش وزن':t>w?'افزایش وزن':'حفظ وزن';
+const sug=Math.round(Math.min(4000,Math.max(1200,t<w?tdee-500:t>w?tdee+400:tdee)));
+const r=(l,k,u='')=>`<div class=li onclick="ask('${l}',${D[k]},'${k}')"><span>${l}</span><b>${fa(D[k])} ${u}</b></div>`;
+return `<div class=row style="justify-content:center">${cat('g','h',130)}${cat('w','l',130)}</div><div class=card><div class=li onclick="askName()"><span>نام شما</span><b>${D.name||'—'}</b></div>${r('قد','h','سانتی‌متر')}${r('سن','age')}${r('وزن هدف','t','کیلو')}${r('سقف کالری روزانه','limit')}
+<div class=li onclick="D.male=!D.male;save()"><span>جنسیت</span><b>${male?'آقا':'خانم'}</b></div><div class=li onclick="ask('وزن جدید',${w},'w',1)"><span>⚖️ وزن فعلی (ثبت وزن جدید)</span><b>${fa(w)} کیلو</b></div></div>
+<div class=card><b>🥗 پیشنهاد رژیم (${g})</b><p>BMI: ${fa((w/((h/100)**2)).toFixed(1))} · نیاز نگهداری: ${fa(Math.round(tdee))} کالری<br>کالری پیشنهادی: ${fa(sug)} · پروتئین: حدود ${fa(Math.round(w*1.6))} گرم · ورزش: ۱۵۰ دقیقه در هفته</p><small>تخمینی است؛ برای شرایط خاص با متخصص تغذیه مشورت کنید.</small><br><br><button onclick="D.limit=${sug};save();toast('ثبت شد ✅')">ثبت به‌عنوان سقف کالری</button></div>`}
+function ask(l,v,k,wt){modal(`<h3>${l}</h3><input id=av value="${v}" inputmode=decimal><button onclick="setV('${k}',${wt||0})">تایید</button>`);$('#av').select()}
+function setV(k,wt){const v=pn($('#av').value);if(v==null)return;const old=D.w;D[k]=v;closeM();
+if(wt){D.wl.push({d:key(new Date()),w:v});const t=D.t,reached=(t<=old&&v<=t)||(t>old&&v>=t),tw=(t<old&&v<old)||(t>old&&v>old);
+save();modal(`<div class=row>${cat('g','h',80)}<h3>خبر وزن</h3></div><p>${reached?'وای! به هدفت رسیدی! 🎉<br>هدیه‌ات: یک روز چیت‌دی کامل 🍰':tw?'آفرین، داری به هدف نزدیک می‌شی! 🐾<br><br>'+POEMS[new Date().getDate()%3]:'اشکالی نداره، یه قدم عقب برای دو قدم جلو. میو، من بهت ایمان دارم 💪'}</p><button onclick="closeM()">ممنون</button>`)}else save()}
+// ───── افزودن غذا
+function addFood(m){modal(`<input id=q placeholder="جستجو در ${fa(F.length)} خوراکی..." oninput="srch('${m}')"><div id=res></div>`);srch(m);$('#q').focus()}
+function srch(m){const q=$('#q').value.trim();$('#res').innerHTML=F.map((f,i)=>[f,i]).filter(([f])=>f.n.includes(q)).slice(0,40).map(([f,i])=>`<div class=li onclick="qty(${i},'${m}')"><b>${f.n}</b><small>${fa(Math.round(f.k))} کالری / ۱۰۰ گرم</small></div>`).join('')+`<div class=li onclick="custom('${m}')">➕ پیدا نکردی؟ غذای دلخواه بساز</div>`}
+function custom(m){modal(`<h3>غذای دلخواه (مقادیر در ۱۰۰ گرم)</h3><input id=cn placeholder="نام" value="${$('#q')?$('#q').value:''}"><input id=ck placeholder="کالری" inputmode=decimal><input id=cs placeholder="قند (گرم)" inputmode=decimal><input id=cf placeholder="چربی (گرم)" inputmode=decimal><button onclick="saveC('${m}')">ذخیره</button>`)}
+function saveC(m){const k=pn($('#ck').value),n=$('#cn').value;if(k==null||!n)return;const f={n,k,s:pn($('#cs').value)||0,f:pn($('#cf').value)||0,u:{'گرم':1},a:''};F.push(f);D.custom.push(f);save();qty(F.length-1,m)}
+function qty(i,m){const f=F[i],us=Object.keys(f.u),u0=us[1]||us[0];modal(`<h3>${f.n}</h3><div class=row><input id=qn value="${u0=='گرم'?100:1}" inputmode=decimal><select id=qu>${us.map(u=>`<option ${u==u0?'selected':''}>${u}</option>`).join('')}</select></div><div class=chips>${[['¼',.25],['½',.5],['۱',1],['۱.۵',1.5],['۲',2],['۳',3]].map(([t,v])=>`<span onclick="$('#qn').value=${v}">${t}</span>`).join('')}</div><button onclick="addLog(${i},'${m}')">ثبت</button>`)}
+function addLog(i,m){const f=F[i],n=pn($('#qn').value),u=$('#qu').value;if(!n)return;const g=n*f.u[u],k=f.k*g/100,s=f.s*g/100,ft=f.f*g/100;
+D.logs.push({d:key(new Date()),meal:m,n:f.n,q:$('#qn').value+' '+u+' ('+Math.round(g)+' گرم)',k,s,f:ft});closeM();save();
+const d=key(new Date()),w=[];
+if(!ok(d))w.push('🚨 از سقف کالری امروز رد شدی!');if(tot(d,'s')>50)w.push('🍬 قند امروزت از ۵۰ گرم گذشت.');if(tot(d,'f')>70)w.push('🧈 چربی امروزت از ۷۰ گرم گذشت.');
+if(k>=450||s>=20||ft>=25||f.k>=400)w.push('😿 '+f.n+' چندان مناسب نیست. بهتره: '+(f.a||'میوه، ماست کم‌چرب یا مغزها'));
+if(w.length){modal(`<div class=row>${cat('w','w',80)}<h3>هشدار میو!</h3></div><p>${w.join('<br><br>')}</p><button onclick="closeM()">باشه</button>`);if(window.Notification&&Notification.permission=='granted')new Notification('رژیم‌دونی',{body:w[0]})}}
+function exDlg(){modal(`<h3>🏃 ثبت ورزش</h3><select id=es>${Object.keys(SP).map(s=>`<option>${s}</option>`).join('')}</select><input id=em value=30 inputmode=numeric placeholder="مدت (دقیقه)"><select id=ei><option value=0>سبک</option><option value=1 selected>متوسط</option><option value=2>شدید</option></select><button onclick="saveEx()">ثبت</button>`)}
+function saveEx(){const s=$('#es').value,m=pn($('#em').value)||0,k=SP[s]*[.8,1,1.3][$('#ei').value]*D.w*m/60;D.ex.push({d:key(new Date()),n:s,min:m,k});closeM();save();toast('🔥 '+fa(Math.round(k))+' کالری سوزوندی! آفرین')}
+function render(){$('#app').innerHTML=[home,calv,dash,prof][tab]();$('#nav').innerHTML=['🐾 امروز','📅 تقویم','📊 داشبورد','👤 من'].map((t,i)=>`<div class="${i==tab?'on':''}" onclick="tab=${i};render();scrollTo(0,0)">${t}</div>`).join('')}
+if(window.Notification&&Notification.permission=='default')document.addEventListener('click',()=>Notification.requestPermission(),{once:true});
+render();if(!D.name)setTimeout(askName,700);
+</script></body></html>
