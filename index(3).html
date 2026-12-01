@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ff8a5b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="رژیم‌دونی">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>رژیم‌دونی 🐱</title>
+<style>
+:root{--p:#ff8a5b;--c:#fff4e6;--i:#3d2c4d;--g:#5cc9a7;--r:#ef5b6b;--y:#ffc857}
+*{box-sizing:border-box}
+body{margin:0;background:var(--c);color:var(--i);font-family:Vazirmatn,Tahoma,system-ui,sans-serif;padding-bottom:84px}
+main{max-width:520px;margin:auto;padding:14px}
+.hd{background:linear-gradient(135deg,#ff8a5b,#ffb38a);border-radius:28px;padding:14px;color:#fff}
+.row{display:flex;align-items:center;gap:10px}.sb{justify-content:space-between}
+.bub{background:#fff;color:var(--i);border-radius:16px;padding:10px;text-align:center;font-weight:700;margin-top:10px}
+.card{background:#fff;border-radius:22px;padding:14px;margin:10px 0}
+button,select,input{font:inherit}
+button{border:0;border-radius:14px;padding:8px 14px;background:var(--p);color:#fff;cursor:pointer}
+button.o{background:#fff;color:var(--p);border:1px solid var(--p)}
+input,select{width:100%;padding:10px;border:1px solid #ddd;border-radius:12px;margin:5px 0}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -2px 12px #0001}
+nav div{text-align:center;font-size:12px;padding:4px 14px;border-radius:14px;cursor:pointer}nav div.on{background:#ffe9d6;font-weight:800}
+.li{padding:10px 4px;border-bottom:1px solid #f0e6dc;display:flex;justify-content:space-between;gap:8px;cursor:pointer}
+.li small{color:#888}
+#m{position:fixed;inset:0;background:#0006;display:none;align-items:flex-end;justify-content:center;z-index:9}#m.on{display:flex}
+.sheet{background:#fff;width:100%;max-width:520px;max-height:85vh;overflow:auto;border-radius:24px 24px 0 0;padding:16px}
+.chips span{display:inline-block;background:var(--c);border-radius:20px;padding:6px 14px;margin:4px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}
+.grid b{font-size:13px}.grid i{display:block}
+.d{aspect-ratio:1;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;cursor:pointer}
+.d.g{background:var(--g);color:#fff}.d.y{background:var(--y);color:#fff}.d.r{background:var(--r);color:#fff}
+.bars{display:flex;align-items:flex-end;justify-content:space-around;height:150px}
+.bars div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;font-size:11px;gap:2px}
+.bars span{width:28px;border-radius:8px}
+.bar{height:8px;background:var(--c);border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--p)}
+#t{position:fixed;top:16px;left:50%;transform:translateX(-50%);background:var(--i);color:#fff;padding:8px 18px;border-radius:20px;opacity:0;transition:.3s;z-index:10;pointer-events:none}#t.on{opacity:1}
+.sw{display:flex;gap:6px}.sw button{flex:1;background:#fff;color:var(--p);border:1px solid var(--p)}.sw button.on{background:var(--p);color:#fff}
+
+body{background:var(--c) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cg fill='%23ff8a5b' opacity='.08'%3E%3Ccircle cx='20' cy='22' r='5'/%3E%3Ccircle cx='32' cy='16' r='5'/%3E%3Ccircle cx='44' cy='22' r='5'/%3E%3Cellipse cx='32' cy='34' rx='10' ry='8'/%3E%3C/g%3E%3C/svg%3E")}
+.ct{display:inline-block;filter:drop-shadow(0 5px 5px #0002);overflow:visible;cursor:pointer}
+.ct .tail{animation:wag 1.6s ease-in-out infinite alternate}
+@keyframes wag{from{transform:rotate(-10deg)}to{transform:rotate(14deg)}}
+.ct .bl{animation:blink 4s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.ct .hd2{animation:nod 2.4s ease-in-out infinite alternate}
+@keyframes nod{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+.ct .ear{animation:tw 5s infinite}
+@keyframes tw{0%,88%,100%{transform:rotate(0)}93%{transform:rotate(14deg)}}
+.ct .bd{animation:br 2.4s ease-in-out infinite alternate}
+@keyframes br{from{transform:scaleY(1)}to{transform:scaleY(1.035)}}
+.ct.jump{animation:jmp .9s ease}
+@keyframes jmp{0%,100%{transform:translateY(0)}40%{transform:translateY(-26px) scaleY(1.06)}}
+.scene{position:relative;background:linear-gradient(160deg,#ffb38a,#ff8a5b 50%,#b784ff);border-radius:32px;padding:16px 12px 0;color:#fff;overflow:hidden;box-shadow:0 10px 24px #ff8a5b55}
+.scene:before{content:"✨ ⭐ 🌙";position:absolute;top:44px;left:14px;opacity:.55;letter-spacing:8px}
+.gr{font-size:21px;font-weight:900}
+.logo{background:#fff3;border-radius:14px;padding:4px 10px;font-weight:900;white-space:nowrap}
+.bub2{position:relative;background:#fff;color:var(--i);border-radius:18px;padding:10px 14px;text-align:center;font-weight:700;margin:16px 10px 12px}
+.bub2:after{content:"";position:absolute;bottom:-9px;right:28%;border:9px solid transparent;border-bottom:0;border-top-color:#fff}
+.cats{display:flex;justify-content:space-around;align-items:flex-end;margin-bottom:-28px;position:relative;z-index:1}
+.sofa{display:flex;justify-content:space-around;background:#6b4a8a;border-radius:26px 26px 0 0;margin:0 -12px;padding:38px 0 8px;font-size:12px;font-weight:700}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.tile{background:#fff;border-radius:18px;padding:10px 6px;text-align:center;box-shadow:0 3px 10px #0000000d}.tile b{font-size:20px;display:block}.tile small{color:#888;font-size:11px}
+.mh{border-radius:14px;padding:6px 10px;margin-bottom:4px}
+.pc{background:linear-gradient(135deg,#fff,#ffe9d6);border:1.5px dashed var(--p)}
+.poem{background:#fff4e6;border-radius:16px;padding:14px;text-align:center;font-size:18px;font-weight:700;line-height:2.2;margin:10px 0}.poem small{display:block;color:#a0527a;font-size:12px}
+nav{left:12px;right:12px;bottom:10px;border-radius:26px;box-shadow:0 6px 20px #3d2c4d26}
+.card{box-shadow:0 3px 12px #3d2c4d0d}
+.gwrap{position:relative;padding-top:22px}.gauge{display:flex;height:14px;border-radius:10px;overflow:hidden}.gauge i{display:block}
+.mk{position:absolute;top:0;transform:translateX(50%);font-size:20px}
+.gl{display:flex;font-size:10px;color:#888;text-align:center}.gl span{display:block}
+.cs{display:flex;gap:6px;overflow-x:auto;padding:6px 0;margin:4px 0}.cs span{white-space:nowrap;background:var(--c);border-radius:20px;padding:5px 12px;cursor:pointer;font-size:13px}.cs span.on{background:var(--p);color:#fff}
+</style></head><body>
+<main id="app"></main>
+<nav id="nav"></nav><div id="m"></div><div id="t"></div>
+<script>
+// داده‌ی غذاها: نام,کالری/۱۰۰گرم,قند,چربی,واحدها(نام:گرم;...),جایگزین — برای افزودن غذا فقط یک خط اضافه کنید
+const CT={'میوه':'م','سبزیجات':'ن ش','لبنیات':'ص م','گوشت و مرغ و ماهی':'ن ش','نان و برنج و غلات':'ص ن ش','آجیل و خشکبار':'م','شیرینی و دسر':'م','نوشیدنی':'ص م','رژیمی و پروتئینی':'ص م','غذای سنتی ایرانی':'ن ش','فست‌فود و بین‌المللی':'ن ش','صبحانه':'ص','روغن و چاشنی':'ن ش'};
+function subcat(n,c){const x=n.replace(/ي/g,'ی').replace(/ك/g,'ک');const has=(...w)=>w.some(t=>x.includes(t));const M={
+'میوه':[[['خشک','کشمش','خرما','توت خشک','برگه'],'میوه خشک'],[['آبمیوه','کمپوت','پوره'],'فرآورده میوه'],[['آب','هندوانه','خربزه','طالبی','توت‌فرنگی','پرتقال','سیب','موز','انگور','هلو','آلو','گیلاس','کیوی','انار','گلابی','نارنگی','لیمو','خرمالو','انجیر','زردآلو','شلیل'],'میوه تازه']],
+'سبزیجات':[[['سبزی','کاهو','اسفناج','جعفری','گشنیز','شوید','ریحان','نعناع'],'سبزی برگی و معطر'],[['سیب‌زمینی','هویج','چغندر','شلغم','پیاز','سیر','ترب','زنجبیل'],'ریشه‌ای و غده‌ای'],[['قارچ'],'قارچ'],[['خیار','گوجه','فلفل','کدو','بادمجان','کلم','گل‌کلم','بروکلی','لوبیا سبز','نخودفرنگی','ذرت'],'سبزی تازه و صیفی']],
+'لبنیات':[[['شیر'],'شیر'],[['ماست','دوغ'],'ماست و دوغ'],[['پنیر','کشک'],'پنیر و کشک'],[['خامه','کره','سرشیر'],'خامه و کره']],
+'گوشت و مرغ و ماهی':[[['مرغ','بوقلمون'],'مرغ و بوقلمون'],[['ماهی','تن ماهی','میگو','میگو'],'ماهی و آبزیان'],[['گوشت گاو','گوساله','گوسفند','گوشت چرخ','کباب','دل','جگر','قلوه'],'گوشت قرمز و احشاء'],[['سوسیس','کالباس','ژامبون'],'فرآورده گوشتی'],[['تخم‌مرغ','تخم مرغ'],'تخم‌مرغ']],
+'نان و برنج و غلات':[[['برنج'],'برنج'],[['نان','لواش','سنگک','بربری','تافتون'],'نان'],[['جو','گندم','بلغور','ذرت','جو دوسر','کینوا','ارزن'],'غلات و حبوبات فرآوری‌شده'],[['ماکارونی','پاستا','رشته','لازانیا'],'پاستا و رشته']],
+'آجیل و خشکبار':[[['بادام','گردو','پسته','فندق','بادام‌زمینی','تخمه','کنجد','چیا','تخم کتان'],'مغزها و دانه‌ها'],[['کشمش','خرما','توت خشک','انجیر خشک','برگه','آلو خشک'],'خشکبار']],
+'شیرینی و دسر':[[['کیک','شیرینی','بیسکویت','کلوچه','ویفر','دونات'],'کیک و شیرینی'],[['بستنی','ژله','پودینگ','فرنی','شله‌زرد','حلوا'],'دسرهای شیرین'],[['شکلات','آبنبات','قند','شکر','عسل','مربا'],'قند و فرآورده‌های شیرین']],
+'نوشیدنی':[[['چای','قهوه','دمنوش','نسکافه'],'نوشیدنی گرم'],[['آبمیوه','نکتار','نوشابه','دلستر','شربت','لیموناد'],'نوشیدنی سرد']],
+'رژیمی و پروتئینی':[[['پروتئین','وی ','بار پروتئینی'],'مکمل و فرآورده پروتئینی'],[['بدون قند','رژیمی','کم‌چرب','زیرو'],'محصولات رژیمی']],
+'غذای سنتی ایرانی':[[['خورش','قورمه','قیمه','فسنجان','آش','آبگوشت','دیزی'],'خورش و غذاهای آبکی'],[['کباب','جوجه','زرشک‌پلو','عدس‌پلو','لوبیاپلو','ته‌چین','استانبولی','دمی','کوکو','کتلت','دلمه','کشک بادمجان'],'غذاهای برنجی و اصلی'],[['نان','نان محلی','حلوا'],'نان و خوراک سنتی']],
+'فست‌فود و بین‌المللی':[[['پیتزا'],'پیتزا'],[['برگر','همبرگر','هات‌داگ','ساندویچ'],'ساندویچ و برگر'],[['سیب‌زمینی سرخ','ناگت','سوخاری','فلافل'],'غذاهای سرخ‌شده و سوخاری'],[['سوشی','تاکو','لازانیا','پاستا'],'غذاهای بین‌المللی']],
+'صبحانه':[[['تخم‌مرغ','املت'],'تخم‌مرغ و املت'],[['عسل','مربا','کره','خامه','پنیر'],'مخلفات صبحانه'],[['جو دوسر','غلات صبحانه','کورن‌فلکس'],'غلات صبحانه']],
+'روغن و چاشنی':[[['روغن','روغن زیتون','روغن کنجد'],'روغن‌ها'],[['سس','مایونز','کچاپ','خردل'],'سس‌ها'],[['نمک','فلفل','ادویه','زردچوبه','دارچین','آبلیمو','سرکه'],'ادویه و چاشنی']]};for(const [words,label] of (M[c]||[]))if(words.some(w=>x.includes(w)))return label;return 'سایر '+c;}
+// داده‌ی غذاها: #دسته سپس خط‌ها: نام,کالری/۱۰۰گرم,قند,چربی,واحدها(نام:گرم;...),جایگزین — برای افزودن غذا فقط یک خط اضافه کنید
+let cc='';const F=`#میوه
+سیب,52,10,0.2,عدد:180
+موز,89,12,0.3,عدد:120
+پرتقال,47,9,0.1,عدد:200
+نارنگی,53,10.5,0.3,عدد:90
+گریپ‌فروت,42,7,0.1,عدد:250
+انگور,69,16,0.2,خوشه:150;مشت:50
+هندوانه,30,6,0.2,برش:300
+خربزه,34,8,0.2,برش:200
+طالبی,34,8,0.2,برش:200
+هلو,39,8,0.3,عدد:150
+شلیل,44,8,0.3,عدد:140
+زردآلو,48,9,0.4,عدد:35
+آلو,46,10,0.3,عدد:60
+گیلاس,63,13,0.2,مشت:60
+آلبالو,50,8.5,0.3,مشت:60
+توت‌فرنگی,32,5,0.3,مشت:80
+تمشک,52,4.4,0.7,مشت:60
+انار,83,14,1.2,عدد:280;مشت:60
+انجیر تازه,74,16,0.3,عدد:50
+انجیر خشک,249,48,0.9,عدد:20
+کیوی,61,9,0.5,عدد:75
+گلابی,57,10,0.1,عدد:180
+خرمالو,70,13,0.2,عدد:170
+آناناس,50,10,0.1,برش:80
+انبه,60,14,0.4,عدد:200
+آووکادو,160,0.7,15,عدد:150
+زیتون,115,0,11,عدد:4
+لیموترش,29,2.5,0.3,عدد:60
+نارگیل تازه,354,6,33,تکه:30
+کشمش,299,59,0.5,قاشق:10;مشت:30
+برگه زردآلو,241,53,0.5,عدد:8
+آلو خشک,240,38,0.4,عدد:10
+توت خشک,330,70,3,مشت:30
+خرما,282,63,0.4,عدد:8
+#سبزیجات
+سیب‌زمینی تنوری,93,1.2,0.1,عدد:170
+خیار,15,2,0.1,عدد:100
+گوجه‌فرنگی,18,3,0.2,عدد:120
+کاهو,15,1,0.2,مشت:40
+کلم,25,3,0.1,مشت:70
+بروکلی,34,1.7,0.4,مشت:90
+گل‌کلم,25,2,0.3,مشت:90
+هویج,41,5,0.2,عدد:70
+سیب‌زمینی آب‌پز,87,1,0.1,عدد:150
+سیب‌زمینی شیرین,86,4,0.1,عدد:150
+پیاز,40,4,0.1,عدد:110
+سیر,149,1,0.5,حبه:4
+اسفناج,23,0.4,0.4,مشت:30
+کدو سبز,17,2,0.3,عدد:200
+بادمجان,25,3,0.2,عدد:250
+فلفل دلمه‌ای,31,4,0.3,عدد:150
+قارچ,22,2,0.3,عدد:20
+لوبیا سبز,31,3,0.2,مشت:60
+نخودفرنگی,81,6,0.4,قاشق:15;مشت:50
+ذرت,86,6,1.2,بلال:150
+کرفس,16,2,0.2,ساقه:40
+چغندر,43,7,0.2,عدد:100
+شلغم,28,4,0.1,عدد:120
+تربچه,16,2,0.1,عدد:10
+سبزی خوردن,25,0.5,0.5,مشت:20
+جعفری,36,1,0.8,مشت:10
+کدو حلوایی,26,3,0.1,تکه:100
+خیارشور,11,2,0.2,عدد:80
+ترشی مخلوط,20,3,0.2,قاشق:20
+رب گوجه,82,12,0.5,قاشق:20
+پیازچه,32,2,0.2,عدد:15
+سالاد فصل,25,3,0.3,کاسه:150
+سالاد شیرازی,35,3,0.3,کاسه:150
+#لبنیات
+شیر بدون چربی,34,5,0.1,لیوان:240
+شیر کامل,61,5,3.3,لیوان:240
+شیر کم‌چرب,46,5,1,لیوان:240
+شیر کاکائو,83,9,2,لیوان:240
+ماست,61,4.7,3.3,کاسه:200;قاشق:30
+ماست کم‌چرب,50,4.5,1.5,کاسه:200;قاشق:30
+ماست یونانی,97,4,5,کاسه:150
+ماست چکیده,120,4,8,قاشق:30
+دوغ,30,3,1,لیوان:250
+ماست و خیار,50,3,2.5,کاسه:200
+کفیر,55,4,1,لیوان:240
+پنیر سفید,264,4,21,لقمه:25;تکه:30,پنیر کم‌چرب
+پنیر خامه‌ای,342,4,34,قاشق:15,پنیر کوتاژ
+پنیر کاتیج,98,3,4.3,قاشق:30
+پنیر پیتزا,280,1,22,مشت:30
+پنیر چدار,403,0.5,33,تکه:25
+پنیر ریکوتا,174,3,13,قاشق:30
+پنیر پارمزان,431,1,29,قاشق:10
+خامه,340,3,36,قاشق:15
+سرشیر,400,3,43,قاشق:15
+کره,717,0,81,قاشق:12;تکه:10,مربا یا عسل کم
+شیر سویا,33,0.5,1.8,لیوان:240
+شیر بادام,17,0.2,1.1,لیوان:240
+بستنی,207,21,11,اسکوپ:60;عدد:100
+#گوشت و مرغ و ماهی
+سینه مرغ خام,120,0,2.6,تکه:150
+ماهی کاد خام,82,0,0.7,تکه:150
+سینه مرغ,165,0,3.6,تکه:150
+ران مرغ,209,0,11,عدد:130
+بال مرغ,203,0,13,عدد:40
+مرغ سرخ‌شده,250,0,15,تکه:120,مرغ گریل
+گوشت گوسفند,294,0,21,تکه:100
+گوشت گاو,250,0,15,تکه:100
+گوشت چرخ‌کرده,254,0,17,قاشق:30
+جگر گوساله,135,0,4.4,تکه:80
+سینه بوقلمون,135,0,1.7,تکه:100
+ماهی سالمون,208,0,13,تکه:150
+ماهی قزل‌آلا,148,0,6.6,عدد:200
+ماهی سرخ‌شده,232,0,14,تکه:150
+ماهی سفید,115,0,2,تکه:150
+تن ماهی در آب,132,0,1,قوطی:120
+تن ماهی در روغن,198,0,8,قوطی:120
+ساردین کنسروی,208,0,11,قوطی:100
+میگو,99,0,0.3,عدد:15
+سوسیس,300,2,27,عدد:60,سینه مرغ
+کالباس,250,2,20,برش:20,ژامبون مرغ
+ژامبون مرغ,110,1,3,برش:20
+بیکن,540,0,42,برش:8
+کباب کوبیده,280,1,17,سیخ:100,جوجه‌کباب
+کباب برگ,215,0,12,سیخ:150
+جوجه‌کباب,190,0,7,سیخ:120
+شیشلیک,230,0,15,سیخ:130
+#نان و برنج و غلات
+گندم کامل خشک,339,0.4,2.5,قاشق:15
+آرد سفید,364,0.3,1,قاشق:10;پیمانه:120
+آرد کامل,340,0.4,2.5,قاشق:10;پیمانه:120
+آرد ذرت,361,0.6,3.9,قاشق:10
+آرد جو,354,0.8,2.3,قاشق:10
+برنج سفید خام,365,0.1,0.7,قاشق:15;پیمانه:185
+ماکارونی خام,371,2.7,1.5,مشت:30
+کینوا خام,368,0,6,قاشق:12
+جو پخته,123,0.3,0.4,کاسه:200
+نان چاودار,259,4,3.3,برش:32
+لوبیا سفید پخته,139,0.3,0.4,کاسه:170
+عدس خشک,352,2,1.1,قاشق:15
+نخود خشک,364,10.7,6,قاشق:15
+لوبیا قرمز خشک,333,2.2,0.8,قاشق:15
+سویا خشک,446,7.3,20,قاشق:15
+نان سنگک,260,1,1,کف‌دست:40;تکه:100
+نان لواش,290,1,1,کف‌دست:25;عدد:60
+نان بربری,270,1,2,کف‌دست:45;تکه:100
+نان تافتون,275,1,1,کف‌دست:30;عدد:90
+نان جو,282,2,2,کف‌دست:40;تکه:100
+نان تست,265,5,3,برش:25
+نان تست سبوس‌دار,247,4,3.4,برش:28
+نان باگت,274,3,1.5,تکه:60
+نان همبرگر,270,6,4,عدد:60
+برنج سفید پخته، ساده,130,0,0.3,بشقاب:200;کفگیر:100;مشت:80
+برنج قهوه‌ای پخته,123,0.4,0.9,بشقاب:200
+پلو با روغن,175,0,5,بشقاب:250
+ماکارونی پخته,158,1,1,بشقاب:250
+ماکارونی سبوس‌دار,124,0.6,1.4,بشقاب:250
+جو دوسر پخته,71,0.3,1.5,کاسه:240
+جو دوسر خام,389,1,7,قاشق:10
+بلغور پخته,83,0.1,0.2,کاسه:200
+کینوا پخته,120,0.9,1.9,کاسه:185
+عدس پخته,116,1.8,0.4,کاسه:200
+نخود پخته,164,4.8,2.6,کاسه:160
+لوبیا قرمز پخته,127,0.3,0.5,کاسه:170
+لوبیا چیتی پخته,143,0.3,0.7,کاسه:170
+باقلا پخته,110,1,0.4,کاسه:170
+ذرت بو داده,387,0.9,4.5,مشت:10
+کورن‌فلکس,357,8,0.4,کاسه:40
+گرانولا,471,24,20,قاشق:15
+نان خشک,380,4,4,تکه:20
+#آجیل و خشکبار
+بادام,579,4,50,مشت:25;عدد:1.2
+گردو,654,3,65,عدد:5;مغز:10
+پسته,562,8,45,مشت:25
+فندق,628,4,61,مشت:25
+بادام‌زمینی,567,4,49,مشت:25
+بادام هندی,553,6,44,مشت:25
+تخمه آفتابگردان,584,3,51,مشت:25
+تخمه کدو,559,1,49,مشت:25
+تخمه هندوانه,557,0,47,مشت:25
+کنجد,573,0.3,50,قاشق:9
+نخودچی,364,10,6,مشت:25
+آجیل مخلوط,600,5,50,مشت:25
+کره بادام‌زمینی,588,9,50,قاشق:16
+چیا,486,0,31,قاشق:12
+بذر کتان,534,2,42,قاشق:10
+نارگیل خشک,660,7,65,قاشق:10
+#شیرینی و دسر
+شکلات شیری,535,57,30,تکه:10;عدد:40,خرما یا شکلات تلخ
+شکلات تلخ,598,24,31,تکه:10
+شکلات صبحانه,539,56,31,قاشق:15,کره بادام‌زمینی
+کیک,350,35,20,برش:80,میوه یا ماست
+کیک شکلاتی,390,36,16,برش:80
+دونات,452,25,25,عدد:60,میوه
+کروسان,406,11,21,عدد:60
+براونی,466,40,24,تکه:50
+بیسکویت,450,20,18,عدد:8
+ویفر,520,30,25,عدد:10
+بستنی میوه‌ای,150,25,3,اسکوپ:60
+ژله,60,14,0,قالب:120
+پودینگ,105,14,3,کاسه:120
+شیربرنج,130,15,3,کاسه:150
+فرنی,110,12,3,کاسه:150
+شله‌زرد,140,18,2,کاسه:150
+حلوا,330,45,18,قاشق:20
+حلوا ارده,570,40,35,تکه:30
+زولبیا و بامیه,450,40,22,عدد:30,میوه تازه
+باقلوا,430,35,25,تکه:40
+گز,450,60,12,تکه:15
+سوهان,520,45,25,تکه:10
+نان برنجی,450,25,25,عدد:10
+نان نخودچی,480,35,22,عدد:10
+کلوچه,420,15,20,عدد:30
+لواشک,300,60,1,تکه:20
+عسل,304,82,0,قاشق:20,خرما
+مربا,250,60,0,قاشق:20,میوه تازه
+شکر,387,100,0,قاشق:5
+قند,387,100,0,حبه:4
+نبات,387,98,0,تکه:10
+پنکیک,227,8,10,عدد:75
+#نوشیدنی
+آب,0,0,0,لیوان:250
+چای ساده,1,0,0,استکان:100;لیوان:200
+چای شیرین,30,7,0,استکان:100;لیوان:200,چای بدون شکر
+چای سبز,1,0,0,لیوان:200
+قهوه,2,0,0,فنجان:150
+قهوه با شیر,30,3,1.5,فنجان:200
+کاپوچینو,40,3,2,لیوان:240
+لاته,50,5,2.5,لیوان:240
+کافی‌میکس پاکتی,444,55,11,پاکت:18
+هات چاکلت,77,9,3,لیوان:240
+نوشابه,42,10.6,0,لیوان:250;قوطی:330,دوغ یا آب با لیمو
+نوشابه رژیمی,1,0,0,قوطی:330
+دلستر,37,9,0,قوطی:330
+آبمیوه,47,10,0,لیوان:250;پاکت:200,میوه تازه
+آب پرتقال تازه,45,9,0.2,لیوان:250
+آب هویج,40,8,0.2,لیوان:250
+آب سیب,46,10,0.1,لیوان:250
+آب انار,54,13,0.3,لیوان:250
+آب لیموترش,22,2.5,0,قاشق:15
+شربت سکنجبین,60,15,0,لیوان:250
+ماءالشعیر,40,9,0,قوطی:330
+آب نارگیل,19,3.7,0.2,لیوان:250
+نوشیدنی انرژی‌زا,45,11,0,قوطی:250,آب یا چای سبز
+اسموتی میوه,60,12,0.5,لیوان:300
+لیموناد,40,10,0,لیوان:250
+شیر موز,75,9,2,لیوان:240
+#رژیمی و پروتئینی
+پودر پروتئین وی,400,3,6,اسکوپ:30
+بار پروتئین,350,12,12,عدد:60
+توفو,76,0.6,4.8,تکه:100
+تمپه,192,0,11,تکه:100
+حمص,166,0.3,10,قاشق:30
+سالاد مرغ,120,2,5,کاسه:200
+سوپ سبزیجات,35,3,1,کاسه:300
+سوپ جو,50,1,1,کاسه:300
+سبوس گندم,216,0.4,4.3,قاشق:10
+کراکر سبوس‌دار,420,4,12,عدد:6
+شیرین‌کننده استویا,0,0,0,قاشق:3
+خوراک سینه مرغ گریل,150,1,3,بشقاب:200
+#غذای سنتی ایرانی
+آبگوشت,110,1,5,کاسه:350
+دیزی,120,1,6,کاسه:400
+آش رشته,110,1,2,کاسه:300;نیم‌کاسه:150
+آش جو,60,1,1.5,کاسه:300
+آش دوغ,55,2.5,2.5,کاسه:300
+عدسی,100,1,3,کاسه:250
+حلیم,160,3,8,کاسه:250
+قورمه‌سبزی,160,1,10.8,کاسه:250;ملاقه:100
+قیمه,150,2,9,کاسه:250;ملاقه:100
+فسنجان,250,5,16,کاسه:250;ملاقه:100,خورشت سبزی
+خورش کرفس,110,1,6,کاسه:250
+خورش بامیه,100,2,6,کاسه:250
+خورش بادمجان,120,3,8,کاسه:250
+خورش آلو اسفناج,120,6,7,کاسه:250
+کوکو سبزی,190,1,12,برش:80
+کوکو سیب‌زمینی,180,1,11,عدد:70
+کوفته تبریزی,170,2,10,عدد:200
+کتلت,260,2,15,عدد:60
+شامی,220,1,14,عدد:50
+کباب تابه‌ای,220,1,15,بشقاب:200
+زرشک‌پلو با مرغ,180,2,6,بشقاب:350
+باقالی‌پلو با گوشت,160,1,6,بشقاب:350
+عدس‌پلو,160,2,4,بشقاب:300
+لوبیاپلو,170,1,5,بشقاب:300
+سبزی‌پلو,160,0,5,بشقاب:300
+آلبالوپلو,170,6,6,بشقاب:300
+ته‌چین مرغ,210,1,9,برش:200
+ته‌دیگ,300,0,14,تکه:40
+دلمه برگ مو,150,3,7,عدد:30
+دلمه فلفل,140,3,7,عدد:150
+میرزاقاسمی,130,3,9,بشقاب:200
+کشک‌بادمجان,160,2,11,بشقاب:200
+بورانی اسفناج,80,3,4,کاسه:150
+سالاد الویه,220,2,17,بشقاب:150,سالاد مرغ
+کله‌پاچه,200,0,14,کاسه:300
+خوراک لوبیا,110,2,3,کاسه:250
+باقلا قاتوق,130,1,7,بشقاب:250
+خوراک مرغ,150,1,6,بشقاب:250
+تاس‌کباب,150,3,9,بشقاب:250
+خوراک ماهی,140,0,6,بشقاب:250
+ماهی شکم‌پر,160,1,8,عدد:250
+#فست‌فود و بین‌المللی
+پیتزا,266,3.6,10,برش:110,ساندویچ مرغ گریل
+پیتزا پپرونی,298,3.8,14,برش:110
+همبرگر,250,5,14,عدد:200,ساندویچ مرغ گریل
+چیزبرگر,303,6,15,عدد:210
+برگر مرغ,250,4,11,عدد:190
+سیب‌زمینی سرخ‌کرده,312,0.3,15,بشقاب:150;مشت:50,سیب‌زمینی آب‌پز
+ناگت مرغ,296,0.5,18,عدد:18
+مرغ سوخاری,260,0.5,15,تکه:110
+ساندویچ کالباس,250,3,13,عدد:200
+ساندویچ مرغ,220,3,8,عدد:220
+ساندویچ فلافل,250,3,10,عدد:220
+فلافل,333,0.5,18,عدد:17
+ساندویچ ژامبون,220,2,8,عدد:180
+هات‌داگ,290,3,17,عدد:120
+شاورما مرغ,190,3,8,عدد:250
+شاورما گوشت,230,3,12,عدد:250
+دونر کباب,220,2,12,عدد:250
+پاستا با سس گوجه,130,4,3,بشقاب:250
+پاستا آلفردو,200,2,10,بشقاب:250
+لازانیا,135,3,6,برش:250
+ماکارونی پنیری,164,3,8,بشقاب:250
+سالاد سزار,150,2,8,کاسه:200
+چیپس,536,0.5,35,مشت:30,بادام یا گردو
+پفک,530,3,32,مشت:30,پاپ‌کورن ساده
+پاپ‌کورن,387,1,4.5,کاسه:20
+نان سیر,350,3,16,برش:40
+پیراشکی,280,3,14,عدد:100
+سمبوسه,300,2,17,عدد:60
+سوشی,150,5,2,عدد:30
+برنج سرخ‌شده,163,1,5,بشقاب:250
+تاکو,226,2,12,عدد:100
+بوریتو,206,2,8,عدد:250
+ساندویچ استیک,250,3,11,عدد:250
+ساندویچ سوسیس,290,3,16,عدد:180
+مایونز,680,1,75,قاشق:14
+سس کچاپ,112,22,0.1,قاشق:17
+#صبحانه
+تخم‌مرغ آب‌پز,140,1,11,عدد:50
+نیمرو,222,1,15,عدد:60
+سفیده تخم‌مرغ,52,0.7,0.2,عدد:33
+زرده تخم‌مرغ,322,0.6,27,عدد:17
+املت,160,2,12,بشقاب:200
+املت گوجه,120,3,9,بشقاب:200
+خاگینه,180,2,13,بشقاب:200
+ساندویچ تخم‌مرغ,230,2,11,عدد:150
+لقمه پنیر و گردو,230,2,15,عدد:60
+نان و کره همراه مربا,300,20,12,عدد:100
+نان و پنیر,270,1,10,لقمه:60
+نان با خامه و عسل,360,25,20,لقمه:70
+کاچی,150,10,5,کاسه:200
+بلغور شیر,120,8,4,کاسه:250
+شیر و کورن‌فلکس,110,10,2,کاسه:250
+فرنچ‌تست,230,10,11,برش:70
+#روغن و چاشنی
+روغن زیتون,884,0,100,قاشق:13.5
+روغن آفتابگردان,884,0,100,قاشق:13.5
+روغن کانولا,884,0,100,قاشق:13.5
+روغن کنجد,884,0,100,قاشق:13.5
+سرکه,18,0.4,0,قاشق:15
+سس خردل,66,0.9,3.3,قاشق:15
+کاکائو پودر,228,1.8,13.7,قاشق:5`.split('\n').flatMap(l=>{if(l[0]=='#'){cc=l.slice(1).trim();return[]}const p=l.split(',');const u={'گرم':1};(p[4]||'').split(';').filter(Boolean).forEach(x=>{const q=x.split(':');u[q[0]]=+q[1]});return[{n:p[0],k:+p[1],s:+p[2],f:+p[3],u,a:p[5]||'',c:cc,sc:subcat(p[0],cc)}]});
+const SP={'پیاده‌روی':3.5,'دویدن':9,'دوچرخه':7,'شنا':7,'یوگا':3,'باشگاه (وزنه)':5,'فوتبال':8,'طناب':11,'پله':8,'رقص':5};
+const MEALS=['صبحانه','ناهار','شام','میان‌وعده'],MI=['🥞','🍛','🍲','🍪'];
+const POEMS=['توانا بود هر که دانا بود<br>ز دانش دل پیر برنا بود','قناعت توانگر کند مرد را<br>خبر کن حریص جهانگرد را','بنی‌آدم اعضای یکدیگرند<br>که در آفرینش ز یک گوهرند'];
+let D=Object.assign({name:'',limit:2000,w:70,h:170,t:65,age:25,male:true,logs:[],ex:[],wl:[],custom:[]},JSON.parse(localStorage.getItem('rd')||'{}'));
+D.custom.forEach(c=>F.push(c));
+const $=s=>document.querySelector(s);
+const save=()=>{localStorage.setItem('rd',JSON.stringify(D));render()};
+const key=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+const sum=(a,f)=>a.reduce((x,e)=>x+e[f],0);
+const day=d=>D.logs.filter(e=>e.d==d),tot=(d,f)=>sum(day(d),f),burn=d=>sum(D.ex.filter(e=>e.d==d),'k');
+const ok=d=>tot(d,'k')<=D.limit+burn(d);
+const fa=n=>String(n).replace(/\d/g,x=>'۰۱۲۳۴۵۶۷۸۹'[x]);
+const pn=s=>{s=String(s).replace(/[۰-۹]/g,x=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(x)).replace('٫','.');const v=parseFloat(s);return isNaN(v)?null:v};
+const NAMES={g:'لیمو',w:'شاتوت'};
+function cat(k,m='n',s=120,c=''){const g=k=='g',fu=g?'#9c99a8':'#fffaf4',sh=g?'#6f6c7c':'#efdfce',be=g?'#d9d6e0':'#fff',ou='#3d2c4d',ir=g?'#e8a93a':'#8ec5d8',co=g?'#4fa3e0':'#ff7aa2';
+const st=`stroke="${ou}" stroke-width="2.6" stroke-linejoin="round"`;
+const ey=x=>m=='h'?`<path d="M${x-9} 62Q${x} 49 ${x+9} 62" fill="none" stroke="${ou}" stroke-width="3.6" stroke-linecap="round"/>`:m=='z'?`<path d="M${x-9} 57Q${x} 66 ${x+9} 57" fill="none" stroke="${ou}" stroke-width="3.4" stroke-linecap="round"/>`:m=='l'?`<text x="${x}" y="67" font-size="21" text-anchor="middle" fill="#ff4d79">♥</text>`:`<g class="bl" style="transform-origin:${x}px 58px"><ellipse cx="${x}" cy="58" rx="9" ry="10.5" fill="#fff" ${st}/><ellipse cx="${x}" cy="59" rx="6.5" ry="8" fill="${ir}"/><ellipse cx="${x}" cy="60" rx="3.2" ry="5.5" fill="${ou}"/><circle cx="${x-2.5}" cy="55" r="2.4" fill="#fff"/></g>`;
+const mouth=m=='h'||m=='l'?`<path d="M60 75Q70 92 80 75Z" fill="#7a2a40" ${st}/><path d="M65 83Q70 89 75 83Q70 80 65 83Z" fill="#ff8fa3"/>`:m=='w'?`<path d="M62 83Q70 75 78 83" fill="none" stroke="${ou}" stroke-width="2.4" stroke-linecap="round"/>`:m=='z'?`<path d="M64 77Q70 82 76 77" fill="none" stroke="${ou}" stroke-width="2.4" stroke-linecap="round"/>`:`<path d="M70 73Q70 80 63 80M70 73Q70 80 77 80" fill="none" stroke="${ou}" stroke-width="2.4" stroke-linecap="round"/>`;
+const tail='M100 140C138 142 142 104 122 94';
+return `<svg class="ct ${c}" viewBox="0 0 140 160" width="${s}" height="${Math.round(s*160/140)}" onclick="meow('${k}',event)">
+<g class="tail" style="transform-origin:100px 140px"><path d="${tail}" fill="none" stroke="${ou}" stroke-width="15" stroke-linecap="round"/><path d="${tail}" fill="none" stroke="${fu}" stroke-width="10" stroke-linecap="round"/>${g?`<path d="${tail}" fill="none" stroke="${sh}" stroke-width="10" stroke-dasharray="4 9"/>`:''}</g>
+<g class="bd" style="transform-origin:70px 156px"><ellipse cx="70" cy="122" rx="38" ry="34" fill="${fu}" ${st}/><ellipse cx="70" cy="130" rx="21" ry="23" fill="${be}"/>${g?`<path d="M36 112l10 2M34 124l12 0M104 112l-10 2M106 124l-12 0" stroke="${sh}" stroke-width="4" stroke-linecap="round"/>`:`<path d="M54 112l6 12 6-12 4 14 6-14 6 12 6-12" fill="none" stroke="${sh}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`}
+<path d="M42 100Q70 114 98 100" fill="none" stroke="${co}" stroke-width="7" stroke-linecap="round"/><circle cx="70" cy="111" r="5" fill="#ffc857" stroke="${ou}" stroke-width="1.6"/>
+<ellipse cx="54" cy="152" rx="13" ry="8" fill="${fu}" ${st}/><ellipse cx="86" cy="152" rx="13" ry="8" fill="${fu}" ${st}/></g>
+<g class="hd2" style="transform-origin:70px 98px">
+<g class="ear" style="transform-origin:100px 34px"><path d="M104 48L100 12L74 32Z" fill="${fu}" ${st}/><path d="M99 36L98 22L86 31Z" fill="#ffb3c1"/></g>
+<path d="M36 48L40 12L66 32Z" fill="${fu}" ${st}/><path d="M41 36L42 22L54 31Z" fill="#ffb3c1"/>
+${g?'':`<path d="M32 60L19 67L31 71L21 80L35 81Z" fill="${fu}" ${st}/><path d="M108 60L121 67L109 71L119 80L105 81Z" fill="${fu}" ${st}/>`}
+<ellipse cx="70" cy="60" rx="42" ry="36" fill="${fu}" ${st}/>
+${g?`<path d="M70 25v12M60 27l2 10M80 27l-2 10M30 58l9 2M31 68l9-1M110 58l-9 2M109 68l-9-1" stroke="${sh}" stroke-width="3.2" stroke-linecap="round"/>`:''}
+<circle cx="40" cy="71" r="6" fill="#ff9fb0" opacity=".5"/><circle cx="100" cy="71" r="6" fill="#ff9fb0" opacity=".5"/>
+${ey(52)}${ey(88)}
+<path d="M66 67h8l-4 5.5Z" fill="#ff8fa3" stroke="${ou}" stroke-width="1.6" stroke-linejoin="round"/>${mouth}
+<path d="M30 66L10 61M30 72L10 74M110 66L130 61M110 72L130 74" stroke="${ou}" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+${m=='w'?`<path d="M41 42L61 48M99 42L79 48" stroke="${ou}" stroke-width="3" stroke-linecap="round"/><path d="M120 38Q127 50 120 56Q113 50 120 38Z" fill="#7fd0ff" stroke="${ou}" stroke-width="1.5"/>`:''}
+</g></svg>`}
+let meowAudio;
+function playMeow(){try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;meowAudio=meowAudio||new AC();if(meowAudio.state==='suspended')meowAudio.resume();const t=meowAudio.currentTime;const o=meowAudio.createOscillator(),o2=meowAudio.createOscillator(),g=meowAudio.createGain(),filter=meowAudio.createBiquadFilter();o.type='sawtooth';o2.type='triangle';filter.type='lowpass';filter.frequency.setValueAtTime(1900,t);o.frequency.setValueAtTime(720,t);o.frequency.exponentialRampToValueAtTime(1120,t+.12);o.frequency.exponentialRampToValueAtTime(470,t+.43);o2.frequency.setValueAtTime(1440,t);o2.frequency.exponentialRampToValueAtTime(2240,t+.12);o2.frequency.exponentialRampToValueAtTime(940,t+.43);g.gain.setValueAtTime(.001,t);g.gain.exponentialRampToValueAtTime(.13,t+.035);g.gain.setValueAtTime(.10,t+.16);g.gain.exponentialRampToValueAtTime(.001,t+.48);o.connect(filter);o2.connect(filter);filter.connect(g);g.connect(meowAudio.destination);o.start(t);o2.start(t);o.stop(t+.5);o2.stop(t+.5)}catch(err){}}
+function meow(k,e){playMeow();const L=['میو~ 🐾','میااااو! گشنمه 🐟','خرخرخر… 💕','دوستت دارم '+(D.name||'')+' 😻','دستت درد نکنه!'];toast(NAMES[k]+': '+L[Math.floor(Math.random()*L.length)]);const x=e.currentTarget;x.classList.add('jump');setTimeout(()=>x.classList.remove('jump'),900)}
+const SEED=Math.random(),NICE=['قشنگ','عزیز','نازنین','خوشگل','جان'];
+const GR={m:['صبح بخیر {n} {c} ☀️','صبح بخیر ای زیبا 🌸','سلام {n} {c}! روزت پر از شیرینی (بدون قند اضافه 😉)','{n} {c}، صبح تو بخیر! گربه‌ها بیدارن 🐾'],d:['ظهر بخیر {n} {c} 🌤️','{n} جان، وقت ناهاره! 🍛','سلام ای زیبا، ظهرت بخیر ✨'],e:['عصر بخیر {n} {c} 🌇','{n} {c}، عصرت بخیر! میان‌وعده‌ی سالم یادت نره 🍎','سلام ای زیبا، عصر قشنگی داریم 💫'],n:['شب بخیر {n} {c} 🌙','{n} {c}، شبت آروم 🌟','سلام ای زیبا، آخر شبی دلمون برات تنگ شد 💕']};
+function greet(){const h=new Date().getHours(),a=GR[h<11?'m':h<17?'d':h<21?'e':'n'];let s=a[Math.floor(SEED*a.length)];const nm=D.name||'';if(!nm)s=s.replace('{n} {c}','ای زیبا').replace('{n} جان','ای زیبا');return s.replace('{n}',nm).replace('{c}',NICE[Math.floor(SEED*10)%5])}
+const PO=[
+{t:'تن آدمی شریف است به جان آدمیت<br>نه همین لباس زیباست نشان آدمیت',a:'سعدی',x:'ارزش آدم به جان و اخلاقشه، نه ظاهر و لباس. رژیم برای سالم‌تر شدنه، نه برای نفرت از خودت. امروز با بدنت دوست باش.'},
+{t:'بنی‌آدم اعضای یکدیگرند<br>که در آفرینش ز یک گوهرند',a:'سعدی',x:'همه‌ی ما به هم وصلیم. امروز از یکی کمک بگیر یا به کسی کمک کن؛ راه سلامتی با همراه آسون‌تره.'},
+{t:'قناعت توانگر کند مرد را<br>خبر کن حریص جهانگرد را',a:'سعدی',x:'بسنده کردن ثروته. امروز به اندازه بخور؛ حرص و زیاده‌خواهی آرامش رو می‌گیره.'},
+{t:'توانا بود هر که دانا بود<br>ز دانش دل پیر برنا بود',a:'فردوسی',x:'دانایی یعنی قدرت. هر چی درباره‌ی خوراکی‌ها بیشتر بدونی، انتخاب بهتری می‌کنی؛ همین اپ هم برای همینه.'},
+{t:'یوسف گم‌گشته باز آید به کنعان غم مخور<br>کلبه‌ی احزان شود روزی گلستان غم مخور',a:'حافظ',x:'روزهایی که وزن ثابت مونده یا سخت گذشته موقتیه. غم نخور و ادامه بده؛ این روزها هم تموم می‌شن.'},
+{t:'آسایش دو گیتی تفسیر این دو حرف است<br>با دوستان مروت با دشمنان مدارا',a:'حافظ',x:'مهربونی و مدارا. با خودت هم مدارا کن: اگه یه روز از برنامه جا موندی ملامتش نکن، فردا دوباره شروع کن.'},
+{t:'ای برادر تو همه اندیشه‌ای<br>مابقی خود استخوان و ریشه‌ای',a:'مولوی',x:'ذهن و نیت تو راهت رو می‌سازه. به خودت بگو «می‌تونم» و قدم‌های کوچیک امروز رو بردار.'},
+{t:'خوردن برای زیستن و ذکر کردن است<br>تو معتقد که زیستن از بهر خوردن است',a:'سعدی',x:'غذا وسیله‌ست نه هدف؛ برای زندگی کردن می‌خوریم. از غذات لذت ببر ولی بذار انرژی بده، نه این‌که زندگی رو بگیره.'},
+{t:'گرچه منزل بس خطرناک است و مقصد ناپدید<br>هیچ راهی نیست کان را نیست پایان غم مخور',a:'حافظ',x:'راه سخته و هدف دوره، اما هر راهی تموم می‌شه. قدم‌های کوچیک روزانه تو رو می‌رسونه.'},
+{t:'صبحدم مرغ چمن با گل نوخاسته گفت<br>ناز کم کن که در این باغ بسی چون تو شکفت',a:'حافظ',x:'هر روز مثل گل تازه‌ای هستی، ولی مغرور نشو و با تلاش ادامه بده. امروز مسابقه‌ات فقط با خودِ دیروزته.'}];
+function poem(i){const n=PO.length;i=i==null?Math.floor(Date.now()/864e5)%n:((i%n)+n)%n;const p=PO[i];modal(`<div class=row style="align-items:flex-end">${cat('w','l',80)}<h3 style="flex:1">📜 شعر امروز${D.name?' برای '+D.name:''}</h3></div><div class=poem>${p.t}<small>— ${p.a}</small></div><b>✨ تفسیر</b><p style="line-height:2">${p.x}</p><div class="row sb"><button class=o onclick="poem(${i-1})">قبلی</button><button class=o onclick="poem(${i+1})">بعدی</button></div>`)}
+function askName(){modal(`<div class=row style="justify-content:center;align-items:flex-end">${cat('g','h',90)}${cat('w','h',90)}</div><h3>سلام! اسمت چیه؟ 🐾</h3><p>تا هر بار که میای، قشنگ صدات کنیم.</p><input id=nm value="${D.name}" placeholder="مثلاً مهدیه"><button onclick="D.name=$('#nm').value.trim();closeM();save()">باشه!</button> <button class=o onclick="closeM()">بعداً</button>`);setTimeout(()=>$('#nm')&&$('#nm').focus(),50)}
+const M=$('#m');
+function modal(h){M.innerHTML='<div class=sheet>'+h+'</div>';M.classList.add('on')}
+function closeM(){M.classList.remove('on')}
+M.onclick=e=>{if(e.target==M)closeM()};
+function toast(t){const x=$('#t');x.textContent=t;x.classList.add('on');setTimeout(()=>x.classList.remove('on'),1600)}
+// تقویم شمسی
+const pf=new Intl.DateTimeFormat('en-u-ca-persian',{year:'numeric',month:'numeric',day:'numeric'});
+const jp=d=>{const p=pf.formatToParts(d),g=t=>+((p.find(x=>x.type==t)||{}).value);return{y:g('year')||g('relatedYear'),m:g('month'),d:g('day')}};
+const firstOf=d=>{const x=new Date(d.getFullYear(),d.getMonth(),d.getDate(),12);x.setDate(x.getDate()-jp(x).d+1);return x};
+const mn=d=>new Intl.DateTimeFormat('fa-IR-u-ca-persian',{month:'long',year:'numeric'}).format(d);
+let cm=firstOf(new Date()),tab=0;
+// ───── صفحه‌ها
+function home(){const d=key(new Date()),e=tot(d,'k'),b=burn(d),lim=D.limit+b,r=e/lim,n=D.name||'عزیزم';
+const msg=e==0?`${n}، امروز چی میل می‌کنی؟ منتظرتیم!`:r<.6?`آفرین ${n}! هنوز جا داری 🐟`:r<=1?'نزدیک سقفی؛ حواست باشه 😼':`میو! از سقف کالری رد شدی ${n} 🙀`;
+const m1=e==0?'n':r<=1?'h':'w',m2=e==0?'n':r<.6?'l':r<=1?'h':'w';
+const col=r<=.85?'var(--g)':r<=1?'var(--y)':'var(--r)',MC=['#ffe3d3','#fff1c9','#e6dcff','#d9f5ea'];
+const today=new Intl.DateTimeFormat('fa-IR-u-ca-persian',{weekday:'long',day:'numeric',month:'long'}).format(new Date());
+const tile=(ic,l,v,mx)=>`<div class=tile>${ic}<b>${fa(Math.round(v))}</b><small>${l}${mx?' از '+fa(mx):''}</small>${mx?`<div class=bar><i style="width:${Math.min(100,100*v/mx)}%;background:${v>mx?'var(--r)':'var(--g)'}"></i></div>`:''}</div>`;
+return `<div class=scene><div class="row sb" style="align-items:flex-start"><div><div class=gr>${greet()}</div><small>${today}</small></div><div class=logo>رژیم‌دونی 🐾</div></div>
+<div class=bub2>${msg}</div><div class=cats>${cat('g',m1,128)}${cat('w',m2,128)}</div><div class=sofa><span>${NAMES.g}</span><span>${NAMES.w}</span></div></div>
+<div class="card row sb pc"><div><b>📜 شعر امروز</b><br><small>یه بیت با تفسیر، مخصوص امروز تو</small></div><button onclick="poem()">بخون</button></div>
+<div class="card row"><svg width=130 height=130 viewBox="0 0 130 130"><path d="M22 44L28 8L56 28Z" fill="${col}" stroke="#3d2c4d" stroke-width="2.5" stroke-linejoin="round"/><path d="M108 44L102 8L74 28Z" fill="${col}" stroke="#3d2c4d" stroke-width="2.5" stroke-linejoin="round"/><circle cx=65 cy=74 r=46 fill=#fff stroke="#fff4e6" stroke-width=12 /><circle cx=65 cy=74 r=46 fill=none stroke="${col}" stroke-width=12 stroke-linecap=round stroke-dasharray="${Math.min(1,r)*289} 289" transform="rotate(-90 65 74)"/><path d="M4 68L16 72M4 80L16 78M126 68L114 72M126 80L114 78" stroke="#3d2c4d" opacity=".35" stroke-linecap="round"/><text x=65 y=76 text-anchor=middle font-size=24 font-weight=900 fill=#3d2c4d>${fa(Math.round(e))}</text><text x=65 y=94 text-anchor=middle font-size=10 fill=#3d2c4d>از ${fa(Math.round(lim))} کالری</text></svg>
+<div style="flex:1;line-height:2"><b style="color:${col};font-size:16px">${lim>=e?'مانده: '+fa(Math.round(lim-e)):'اضافه: '+fa(Math.round(e-lim))} کالری</b><br><button class=o onclick="exDlg()">🏃 ثبت ورزش</button></div></div>
+<div class=tiles>${tile('🍬','قند (گرم)',tot(d,'s'),50)}${tile('🧈','چربی (گرم)',tot(d,'f'),70)}${tile('🔥','کالری ورزش',b,0)}</div>`+
+MEALS.map((m,mi)=>{const it=D.logs.map((e,i)=>[e,i]).filter(([e])=>e.d==d&&e.meal==m);
+return `<div class=card><div class="row sb mh" style="background:${MC[mi]}"><b style="font-size:16px">${MI[mi]} ${m}</b><span>${fa(Math.round(sum(it.map(x=>x[0]),'k')))} کالری <button onclick="addFood('${m}')">＋</button></span></div>${it.map(([e,i])=>`<div class=li><span>${e.n}<br><small>${e.q}</small></span><span>${fa(Math.round(e.k))} <button class=o onclick="D.logs.splice(${i},1);save()">✕</button></span></div>`).join('')||'<small>هنوز چیزی ثبت نشده 🐟</small>'}</div>`}).join('')}
+function calv(){const days=[];let x=new Date(cm);const m=jp(x).m;while(jp(x).m==m){days.push(new Date(x));x.setDate(x.getDate()+1)}
+return `<div class="row sb"><button class=o onclick="mv(-1)">›</button><h2>${mn(cm)}</h2><button class=o onclick="mv(1)">‹</button></div><div class=grid>${[...'شیدسچپج'].map(s=>`<b>${s}</b>`).join('')}${'<i></i>'.repeat((cm.getDay()+1)%7)}${days.map(d=>{const k=key(d),h=day(k).length,e=tot(k,'k'),l=D.limit+burn(k);const c=!h?'':e<=l?'g':e<=l*1.1?'y':'r';return `<div class="d ${c}" onclick="dayInfo('${k}')">${fa(jp(d).d)}</div>`}).join('')}</div><p>🟩 در محدوده &nbsp; 🟨 کمی بالا &nbsp; 🟥 رد شدی</p>`}
+function mv(s){cm=firstOf(new Date(cm.getTime()+(s<0?-86400000:32*86400000)));render()}
+function dayInfo(k){const e=tot(k,'k');modal(`<h3>${fa(Math.round(e))} از ${fa(Math.round(D.limit+burn(k)))} کالری</h3>${day(k).map(x=>`<div class=li><span>${x.meal}: ${x.n}</span><span>${fa(Math.round(x.k))}</span></div>`).join('')||'چیزی ثبت نشده 😺'}`)}
+function dash(){const now=new Date(),days=Array.from({length:7},(_,i)=>{const d=new Date(now);d.setDate(d.getDate()-6+i);return d});
+const v=days.map(d=>tot(key(d),'k')),mx=Math.max(D.limit,...v);
+const top={};days.forEach(d=>day(key(d)).forEach(e=>top[e.n]=(top[e.n]||0)+e.k));const tp=Object.entries(top).sort((a,b)=>b[1]-a[1]).slice(0,5);
+const lg=days.map(key).filter(k=>day(k).length),okd=lg.filter(ok).length;
+const mins=sum(D.ex.filter(e=>days.some(d=>key(d)==e.d)),'min');
+const as=lg.length?sum(lg.map(k=>({s:tot(k,'s')})),'s')/lg.length:0,af=lg.length?sum(lg.map(k=>({f:tot(k,'f')})),'f')/lg.length:0;
+const hm=D.h/100,bmi=D.w/(hm*hm),cl=bmi<18.5?['کمبود وزن','#4fa3e0','کمی بیشتر بخور و پروتئین رو جدی بگیر 🥛']:bmi<25?['نرمال','var(--g)','عالیه! همین ریتم رو حفظ کن 🎉']:bmi<30?['اضافه وزن','var(--y)','با کمی تحرک و کنترل کالری برمی‌گردی 💪']:['چاقی','var(--r)','قدم‌های کوچیک و پیوسته؛ با متخصص تغذیه هم مشورت کن 🩺'];
+const pos=Math.max(2,Math.min(98,(bmi-15)/25*100));
+const bmiCard=`<div class=card><div class="row sb"><b>⚖️ شاخص توده بدنی (BMI)</b><b style="color:${cl[1]};font-size:24px">${fa(bmi.toFixed(1))}</b></div><div class=gwrap><div class=gauge><i style="flex:3.5;background:#4fa3e0"></i><i style="flex:6.5;background:var(--g)"></i><i style="flex:5;background:var(--y)"></i><i style="flex:10;background:var(--r)"></i></div><span class=mk style="right:${pos}%">🐱</span></div><div class=gl><span style="flex:3.5">کمبود</span><span style="flex:6.5">نرمال</span><span style="flex:5">اضافه</span><span style="flex:10">چاقی</span></div><p>وضعیت تو: <b style="color:${cl[1]}">${cl[0]}</b><br>محدوده‌ی وزن سالم برای قد ${fa(D.h)}: ${fa(Math.round(18.5*hm*hm))} تا ${fa(Math.round(24.9*hm*hm))} کیلوگرم<br>${cl[2]}</p></div>`;
+const tip=!lg.length?'هنوز داده‌ای نیست؛ اولین وعده‌ات رو ثبت کن!':okd>=lg.length*.7?'هفته‌ی عالی‌ای داشتی! 🐾':mins<150?'کمی ورزش بیشتر کمک می‌کنه؛ هفته‌ای ۱۵۰ دقیقه توصیه‌ی سازمان جهانی بهداشته.':'کمی از سقف کالری بالاتر رفتی؛ میان‌وعده‌ها رو سبک‌تر کن.';
+return `<h2>📊 داشبورد</h2>${bmiCard}<div class=card>کالری ۷ روز اخیر<div class=bars>${days.map((d,i)=>`<div>${fa(Math.round(v[i]))}<span style="height:${4+110*v[i]/mx}px;background:${!v[i]?'#ddd':ok(key(d))?'var(--g)':'var(--r)'}"></span>${fa(jp(d).d)}</div>`).join('')}</div><small>سقف روزانه: ${fa(D.limit)} کالری</small></div>
+<div class=row><div class=card style="flex:1;text-align:center"><h2>${fa(okd)} از ${fa(lg.length)}</h2>روز موفق ✅</div><div class=card style="flex:1;text-align:center"><h2>${fa(Math.round(mins))} / ۱۵۰</h2>دقیقه ورزش 🏃</div></div>
+<div class=card>میانگین روزانه — قند: ${fa(Math.round(as))} گرم · چربی: ${fa(Math.round(af))} گرم<br><br><b>🍽️ پرکالری‌ترین‌ها</b>${tp.map(([n,k])=>`<div class=li style="display:block"><div class=row style="justify-content:space-between"><span>${n}</span><span>${fa(Math.round(k))}</span></div><div class=bar><i style="width:${100*k/tp[0][1]}%"></i></div></div>`).join('')}</div>
+<div class="card row" style="background:#ffe9d6">${cat('g',(!lg.length||okd>=lg.length*.7)?'h':'w',90)}<span>${tip}</span></div>`}
+function prof(){const{w,h,t,age,male,limit}=D,tdee=(10*w+6.25*h-5*age+(male?5:-161))*1.4,g=t<w?'کاهش وزن':t>w?'افزایش وزن':'حفظ وزن';
+const sug=Math.round(Math.min(4000,Math.max(1200,t<w?tdee-500:t>w?tdee+400:tdee)));
+const r=(l,k,u='')=>`<div class=li onclick="ask('${l}',${D[k]},'${k}')"><span>${l}</span><b>${fa(D[k])} ${u}</b></div>`;
+return `<div class=row style="justify-content:center">${cat('g','h',130)}${cat('w','l',130)}</div><div class=card><div class=li onclick="askName()"><span>نام شما</span><b>${D.name||'—'}</b></div>${r('قد','h','سانتی‌متر')}${r('سن','age')}${r('وزن هدف','t','کیلو')}${r('سقف کالری روزانه','limit')}
+<div class=li onclick="D.male=!D.male;save()"><span>جنسیت</span><b>${male?'آقا':'خانم'}</b></div><div class=li onclick="ask('وزن جدید',${w},'w',1)"><span>⚖️ وزن فعلی (ثبت وزن جدید)</span><b>${fa(w)} کیلو</b></div></div>
+<div class=card><b>🥗 پیشنهاد رژیم (${g})</b><p>BMI: ${fa((w/((h/100)**2)).toFixed(1))} · نیاز نگهداری: ${fa(Math.round(tdee))} کالری<br>کالری پیشنهادی: ${fa(sug)} · پروتئین: حدود ${fa(Math.round(w*1.6))} گرم · ورزش: ۱۵۰ دقیقه در هفته</p><small>تخمینی است؛ برای شرایط خاص با متخصص تغذیه مشورت کنید.</small><br><br><button onclick="D.limit=${sug};save();toast('ثبت شد ✅')">ثبت به‌عنوان سقف کالری</button></div>`}
+function ask(l,v,k,wt){modal(`<h3>${l}</h3><input id=av value="${v}" inputmode=decimal><button onclick="setV('${k}',${wt||0})">تایید</button>`);$('#av').select()}
+function setV(k,wt){const v=pn($('#av').value);if(v==null)return;const old=D.w;D[k]=v;closeM();
+if(wt){D.wl.push({d:key(new Date()),w:v});const t=D.t,reached=(t<=old&&v<=t)||(t>old&&v>=t),tw=(t<old&&v<old)||(t>old&&v>old);
+save();modal(`<div class=row>${cat('g','h',80)}<h3>خبر وزن</h3></div><p>${reached?'وای! به هدفت رسیدی! 🎉<br>هدیه‌ات: یک روز چیت‌دی کامل 🍰':tw?'آفرین، داری به هدف نزدیک می‌شی! 🐾<br><br>'+POEMS[new Date().getDate()%3]:'اشکالی نداره، یه قدم عقب برای دو قدم جلو. میو، من بهت ایمان دارم 💪'}</p><button onclick="closeM()">ممنون</button>`)}else save()}
+// ───── افزودن غذا
+let cf='همه',sf='همه',OL=[];const AP=Object.keys(CT).slice(9,11);const CH=['همه','🥞 صبحانه','🍛 ناهار','🍲 شام','🍪 میان‌وعده',...Object.keys(CT)],ML={'🥞 صبحانه':'ص','🍛 ناهار':'ن','🍲 شام':'ش','🍪 میان‌وعده':'م'};
+function subOptions(){return [...new Set(F.filter(f=>f.c===cf).map(f=>f.sc||('سایر '+cf)))].sort((a,b)=>a.localeCompare(b,'fa'));}
+function addFood(m){cf='همه';sf='همه';modal(`<input id=q placeholder="جستجو در ${fa(F.length)} خوراکی..." oninput="srch('${m}')"><div class=cs>${CH.map((c,i)=>`<span onclick="cf=CH[${i}];sf='همه';srch('${m}')">${c}</span>`).join('')}</div><div id=subchips></div><div id=res></div>`);srch(m);$('#q').focus()}
+function srch(m){const q=$('#q').value.trim(),L=F.filter(f=>f.n.includes(q)&&(cf=='همه'||(ML[cf]?(CT[f.c]||'').includes(ML[cf]):f.c==cf))&&(sf=='همه'||f.sc===sf));
+document.querySelectorAll('.cs span').forEach(s=>s.classList.toggle('on',s.textContent==cf));
+const sub=$('#subchips');if(sub)sub.innerHTML=cf!='همه'&&!ML[cf]?`<div class=cs><span class="${sf=='همه'?'on':''}" onclick="sf='همه';srch('${m}')">همه زیرگروه‌ها</span>${subOptions().map(x=>`<span class="${sf==x?'on':''}" onclick="sf='${x}';srch('${m}')">${x}</span>`).join('')}</div>`:'';
+$('#res').innerHTML=`<small>${fa(L.length)} مورد</small>`+L.slice(0,60).map(f=>`<div class=li onclick="qty(${F.indexOf(f)},'${m}')"><b>${f.n}</b><small>${AP.includes(f.c)?'≈ ':''}${fa(Math.round(f.k))} کالری / ۱۰۰ گرم</small></div>`).join('')+`<div class=li onclick="online('${m}')">🌐 پیدا نکردی؟ جستجو در اینترنت</div><div class=li onclick="custom('${m}')">➕ غذای دلخواه بساز</div>`}
+async function online(m){const q=$('#q').value.trim();if(!q)return toast('اول یه اسم بنویس');$('#res').innerHTML='<div class=li>در حال جستجو… 🔎</div>';
+try{const r=await fetch('https://world.openfoodfacts.org/cgi/search.pl?search_simple=1&action=process&json=1&page_size=20&fields=product_name,brands,nutriments&search_terms='+encodeURIComponent(q));const j=await r.json();
+OL=(j.products||[]).filter(p=>p.product_name&&p.nutriments&&p.nutriments['energy-kcal_100g']!=null).map(p=>({n:(p.product_name+(p.brands?' ('+p.brands.split(',')[0]+')':'')).replace(/[<>"']/g,''),k:+p.nutriments['energy-kcal_100g'],s:+p.nutriments['sugars_100g']||0,f:+p.nutriments['fat_100g']||0,u:{'گرم':1},a:'',c:'آنلاین',sc:'نتایج آنلاین'}));
+$('#res').innerHTML=OL.map((f,i)=>`<div class=li onclick="pickOL(${i},'${m}')"><b>${f.n}</b><small>${fa(Math.round(f.k))} کالری</small></div>`).join('')||'<div class=li>چیزی پیدا نشد؛ اسم انگلیسی هم امتحان کن</div>'}catch(e){$('#res').innerHTML='<div class=li>اینترنت در دسترس نیست 😿</div>'}}
+function pickOL(i,m){F.push(OL[i]);qty(F.length-1,m)}
+function custom(m){modal(`<h3>غذای دلخواه (مقادیر در ۱۰۰ گرم)</h3><input id=cn placeholder="نام" value="${$('#q')?$('#q').value:''}"><input id=ck placeholder="کالری" inputmode=decimal><input id=cs placeholder="قند (گرم)" inputmode=decimal><input id=cf placeholder="چربی (گرم)" inputmode=decimal><button onclick="saveC('${m}')">ذخیره</button>`)}
+function saveC(m){const k=pn($('#ck').value),n=$('#cn').value;if(k==null||!n)return;const f={n,k,s:pn($('#cs').value)||0,f:pn($('#cf').value)||0,u:{'گرم':1},a:'',c:'غذای دلخواه',sc:'غذای دلخواه'};F.push(f);D.custom.push(f);save();qty(F.length-1,m)}
+const GU={'قاشق چای‌خوری':5,'قاشق مرباخوری':10,'قاشق غذاخوری':15,'استکان':100,'فنجان':150,'لیوان':200,'کاسه':250,'نیم‌کاسه':125,'مشت':30,'کف‌دست':30,'بشقاب':300,'تکه':50,'برش':50,'عدد':100,'سیخ':100};
+const allU=f=>{const o=Object.assign({'گرم':1},f.u);for(const k in GU)if(!(k in o))o[k]=GU[k];return o};
+function qty(i,m){const f=F[i],U=allU(f),us=Object.keys(U),u0=us[1]||us[0];modal(`<h3>${f.n}</h3><div class=row><input id=qn value="${u0=='گرم'?100:1}" inputmode=decimal><select id=qu onchange="$('#qw').value=allU(F[${i}])[this.value]">${us.map(u=>`<option value="${u}" ${u==u0?'selected':''}>${u}${u in f.u?'':' ≈'}</option>`).join('')}</select></div><small>وزن هر واحد (گرم)؛ واحدهای «≈» تقریبی‌ان، اگه می‌دونی اصلاحش کن</small><input id=qw value="${U[u0]}" inputmode=decimal><small>کالری در ۱۰۰ گرم${AP.includes(f.c)?' (تقریبی، بسته به دستور پخت)':''}؛ اگه عدد دقیق‌تری داری اصلاحش کن</small><input id=qk value="${f.k}" inputmode=decimal><div class=chips>${[['¼',.25],['½',.5],['۱',1],['۱.۵',1.5],['۲',2],['۳',3]].map(([t,v])=>`<span onclick="$('#qn').value=${v}">${t}</span>`).join('')}</div><button onclick="addLog(${i},'${m}')">ثبت</button>`)}
+function addLog(i,m){const f=F[i],n=pn($('#qn').value),u=$('#qu').value;if(!n)return;const g=n*(pn($('#qw').value)||allU(f)[u]),kin=pn($('#qk').value),kk=kin==null?f.k:kin,r=f.k>0?kk/f.k:1,k=kk*g/100,s=f.s*g/100*r,ft=f.f*g/100*r;
+D.logs.push({d:key(new Date()),meal:m,n:f.n,q:$('#qn').value+' '+u+' ('+Math.round(g)+' گرم)',k,s,f:ft});closeM();save();
+const d=key(new Date()),w=[];
+if(!ok(d))w.push('🚨 از سقف کالری امروز رد شدی!');if(tot(d,'s')>50)w.push('🍬 قند امروزت از ۵۰ گرم گذشت.');if(tot(d,'f')>70)w.push('🧈 چربی امروزت از ۷۰ گرم گذشت.');
+if(k>=450||s>=20||ft>=25||f.k>=400)w.push('😿 '+f.n+' چندان مناسب نیست. بهتره: '+(f.a||'میوه، ماست کم‌چرب یا مغزها'));
+if(w.length){modal(`<div class=row>${cat('w','w',80)}<h3>هشدار میو!</h3></div><p>${w.join('<br><br>')}</p><button onclick="closeM()">باشه</button>`);if(window.Notification&&Notification.permission=='granted')new Notification('رژیم‌دونی',{body:w[0]})}}
+function exDlg(){modal(`<h3>🏃 ثبت ورزش</h3><select id=es>${Object.keys(SP).map(s=>`<option>${s}</option>`).join('')}</select><input id=em value=30 inputmode=numeric placeholder="مدت (دقیقه)"><select id=ei><option value=0>سبک</option><option value=1 selected>متوسط</option><option value=2>شدید</option></select><button onclick="saveEx()">ثبت</button>`)}
+function saveEx(){const s=$('#es').value,m=pn($('#em').value)||0,k=SP[s]*[.8,1,1.3][$('#ei').value]*D.w*m/60;D.ex.push({d:key(new Date()),n:s,min:m,k});closeM();save();toast('🔥 '+fa(Math.round(k))+' کالری سوزوندی! آفرین')}
+function render(){$('#app').innerHTML=[home,calv,dash,prof][tab]();$('#nav').innerHTML=['🐾 امروز','📅 تقویم','📊 داشبورد','👤 من'].map((t,i)=>`<div class="${i==tab?'on':''}" onclick="tab=${i};render();scrollTo(0,0)">${t}</div>`).join('')}
+if(window.Notification&&Notification.permission=='default')document.addEventListener('click',()=>Notification.requestPermission(),{once:true});
+render();if(!D.name)setTimeout(askName,700);
+</script></body></html>
